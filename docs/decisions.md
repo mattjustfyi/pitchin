@@ -23,3 +23,7 @@ Add the action to monitor new problematic dependencies to help stay on top of th
 ## 2026-11-30: No PR requirement
 
 Claude can't do formal PR reviews only add a comment on the PR, so gating on a review would not work.
+
+## 2026-11-30: Schedule IDs in occurrence IDs
+
+Add and use a schedule ID as part of the session ID. This is the most robust as compared to an index or date and essentially costs nothing to use.
