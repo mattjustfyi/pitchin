@@ -9,6 +9,10 @@
 
 - If you're working to a plan in a document (for example [docs/PLAN.md](docs/PLAN.md)), mark each piece of work with a ✅ in the same commit that completes it.
 
+## Pull requests
+
+- After opening a pull request, turn on Auto-fix for it.
+
 ## Reusability
 
 - The code should stay reusable for other sites with other types of events (see [README](README.md#keeping-the-code-reusable)).
