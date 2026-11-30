@@ -48,14 +48,15 @@ pnpm --filter web dev
 
 Run from the repo root:
 
-| Script           | What it does                                            |
-| ---------------- | ------------------------------------------------------- |
-| `pnpm lint`      | ESLint, then a Prettier format check                    |
-| `pnpm format`    | Format everything with Prettier                         |
-| `pnpm typecheck` | Type-check every package                                |
-| `pnpm test`      | Run every package's tests (Vitest)                      |
-| `pnpm build`     | Build the web app into `apps/web/dist`                  |
-| `pnpm generate`  | Expand the source data into `events.json` (from step 8) |
+| Script               | What it does                                            |
+| -------------------- | ------------------------------------------------------- |
+| `pnpm lint`          | ESLint, then a Prettier format check                    |
+| `pnpm format`        | Format everything with Prettier                         |
+| `pnpm typecheck`     | Type-check every package                                |
+| `pnpm test`          | Run every package's tests (Vitest)                      |
+| `pnpm build`         | Build the web app into `apps/web/dist`                  |
+| `pnpm validate:data` | Check the source data against its schema                |
+| `pnpm generate`      | Expand the source data into `events.json` (from step 8) |
 
 ### Layout
 
