@@ -58,6 +58,8 @@ export const seriesSchema = z.strictObject({
   source_url: z.union([z.httpUrl(), z.literal('not found')], {
     error: 'Expected an http(s) URL or "not found"',
   }),
+  // False when source_url is known to be bad; the site hides the link.
+  link_ok: z.boolean(),
   type: text,
   category: text,
   application_required: text,

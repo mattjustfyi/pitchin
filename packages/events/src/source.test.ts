@@ -13,6 +13,7 @@ const series = {
   location: 'Example Park',
   region: 'Adelaide metro',
   source_url: 'https://example.org/',
+  link_ok: true,
   type: 'volunteering',
   category: 'Bushcare',
   application_required: 'not found',
@@ -81,11 +82,19 @@ describe('seriesSchema', () => {
     expect(seriesSchema.safeParse(backlog).success).toBe(true)
   })
 
+  it('accepts link_ok false', () => {
+    expect(seriesSchema.safeParse({ ...series, link_ok: false }).success).toBe(
+      true,
+    )
+  })
+
   it.each([
     ['an empty string', { organisation: '' }],
     ['a source_url that is not a URL', { source_url: 'see website' }],
     ['a non-http source_url', { source_url: 'mailto:a@example.org' }],
     ['a missing field', { census_flags: undefined }],
+    ['a missing link_ok', { link_ok: undefined }],
+    ['a non-boolean link_ok', { link_ok: 'false' }],
     ['an unknown key', { regions: [] }],
     [
       'a last_checked_at that is not a month',
