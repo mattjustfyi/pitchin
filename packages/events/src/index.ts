@@ -1,1 +1,1 @@
-export const PACKAGE_NAME = '@pitchin/events'
+export * from './source.ts'

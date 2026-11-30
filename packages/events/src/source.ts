@@ -1,0 +1,88 @@
+// Schema for the hand and bot curated source file of event series.
+// Field names are snake_case to match the JSON.
+import * as z from 'zod'
+
+const text = z.string().min(1)
+
+// Local wall-clock time, HH:MM.
+const time = z.iso.time({ precision: -1 })
+
+// Only the rule shapes that can be expanded from any anchor date. DTSTART,
+// UNTIL, COUNT and INTERVAL are rejected: INTERVAL needs a real anchor date.
+const day = '(MO|TU|WE|TH|FR|SA|SU)'
+const nthDay = `-?[1-5]${day}`
+const month = '(1[0-2]|[1-9])'
+const list = (item: string) => `${item}(,${item})*`
+const rrulePattern = new RegExp(
+  `^FREQ=(WEEKLY;BYDAY=${list(day)}|MONTHLY;BYDAY=${list(nthDay)})` +
+    `(;BYMONTH=${list(month)})?$`,
+)
+const rrule = z.string().regex(rrulePattern, {
+  error:
+    'Expected a weekly or monthly BYDAY rule with optional BYMONTH, such as FREQ=MONTHLY;BYDAY=-1SU',
+})
+
+const scheduleFields = {
+  start_time: time.nullable(),
+  end_time: time.nullable(),
+  label: text.optional(),
+  // Set on events that span several days, starting on each matched date.
+  duration_days: z.int().min(2).optional(),
+}
+
+export const rruleScheduleSchema = z.strictObject({
+  rrule,
+  ...scheduleFields,
+})
+
+export const rdatesScheduleSchema = z.strictObject({
+  rdates: z.array(z.iso.date()).min(1),
+  ...scheduleFields,
+})
+
+// A schedule has exactly one of rrule or rdates.
+export const scheduleSchema = z.union([
+  rruleScheduleSchema,
+  rdatesScheduleSchema,
+])
+
+export const seriesSchema = z.strictObject({
+  id: text,
+  event_name: text,
+  organisation: text,
+  dates_or_rule: text,
+  location: text,
+  region: text,
+  source_url: z.union([z.httpUrl(), z.literal('not found')], {
+    error: 'Expected an http(s) URL or "not found"',
+  }),
+  type: text,
+  category: text,
+  application_required: text,
+  census_flags: text.nullable(),
+  // Empty when there are no published or inferable dates.
+  schedules: z.array(scheduleSchema),
+  schedule_notes: text.nullable(),
+})
+
+export const sourceFileSchema = z
+  .array(seriesSchema)
+  .superRefine((series, ctx) => {
+    const seen = new Set<string>()
+    series.forEach(({ id }, index) => {
+      if (seen.has(id)) {
+        ctx.addIssue({
+          code: 'custom',
+          message: `Duplicate series id "${id}"`,
+          path: [index, 'id'],
+        })
+      }
+      seen.add(id)
+    })
+  })
+
+export type RRuleSchedule = z.infer<typeof rruleScheduleSchema>
+export type RDatesSchedule = z.infer<typeof rdatesScheduleSchema>
+export type Schedule = z.infer<typeof scheduleSchema>
+export type Series = z.infer<typeof seriesSchema>
+export type SourceFile = z.infer<typeof sourceFileSchema>

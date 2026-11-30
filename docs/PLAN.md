@@ -79,7 +79,7 @@ Notes from profiling `data/working-bee-events-rrule.json`. These shape steps 5â€
 
 **5. Source schema and validation**
 
-- In `packages/events`, write a zod schema for the source file as it is today: series fields, and a `schedules[]` union of rrule, rdates, label, duration_days and nullable times.
+- âœ… In `packages/events`, write a zod schema for the source file as it is today: series fields, and a `schedules[]` union of rrule, rdates, label, duration_days and nullable times.
 - Add `pnpm validate:data`, which parses the source file and fails with readable errors. Run it in CI.
 - **Done when:** the current file validates, or the schema exposes real problems, which we then fix in the data.
 
