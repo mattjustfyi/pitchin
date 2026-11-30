@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest'
 import * as z from 'zod'
-import { scheduleSchema, seriesSchema, sourceFileSchema } from './index.ts'
+import {
+  kindSchema,
+  regionSchema,
+  scheduleSchema,
+  seriesSchema,
+  sourceFileSchema,
+} from './index.ts'
 
 const times = { start_time: '10:00', end_time: '14:00' }
 const weekly = { rrule: 'FREQ=WEEKLY;BYDAY=TU', ...times }
@@ -12,10 +18,12 @@ const series = {
   dates_or_rule: 'Every Tuesday',
   location: 'Example Park',
   region: 'Adelaide metro',
+  regions: ['adelaide-east-hills'],
   source_url: 'https://example.org/',
   link_ok: true,
   type: 'volunteering',
   category: 'Bushcare',
+  kinds: ['bushland-parks'],
   registration: 'unknown',
   registration_note: 'not found',
   census_flags: null,
@@ -83,6 +91,32 @@ describe('seriesSchema', () => {
     expect(seriesSchema.safeParse(backlog).success).toBe(true)
   })
 
+  it('accepts several regions and kinds', () => {
+    const boundary = {
+      ...series,
+      regions: ['adelaide-south', 'fleurieu-kangaroo-island'],
+      kinds: ['bushland-parks', 'wildlife'],
+    }
+    expect(seriesSchema.safeParse(boundary).success).toBe(true)
+  })
+
+  it('accepts empty regions and kinds on a series with no schedules', () => {
+    const backlog = { ...series, schedules: [], regions: [], kinds: [] }
+    expect(seriesSchema.safeParse(backlog).success).toBe(true)
+  })
+
+  it('accepts empty kinds on a scheduled exercise series', () => {
+    const walk = { ...series, type: 'exercise', kinds: [] }
+    expect(seriesSchema.safeParse(walk).success).toBe(true)
+  })
+
+  it('still needs regions on a scheduled exercise series', () => {
+    const walk = { ...series, type: 'exercise', kinds: [], regions: [] }
+    expect(seriesSchema.safeParse(walk).error?.issues).toMatchObject([
+      { path: ['regions'] },
+    ])
+  })
+
   it('accepts link_ok false', () => {
     expect(seriesSchema.safeParse({ ...series, link_ok: false }).success).toBe(
       true,
@@ -96,7 +130,7 @@ describe('seriesSchema', () => {
     ['a missing field', { census_flags: undefined }],
     ['a missing link_ok', { link_ok: undefined }],
     ['a non-boolean link_ok', { link_ok: 'false' }],
-    ['an unknown key', { regions: [] }],
+    ['an unknown key', { kind: 'wildlife' }],
     [
       'a last_checked_at that is not a month',
       { last_checked_at: '2026-13-40' },
@@ -108,8 +142,32 @@ describe('seriesSchema', () => {
     ['an invalid registration', { registration: 'maybe' }],
     ['a missing registration', { registration: undefined }],
     ['the old application_required key', { application_required: 'none' }],
+    ['a missing regions', { regions: undefined }],
+    ['an unknown region', { regions: ['adelaide-metro'] }],
+    ['a region that is not an array', { regions: 'adelaide-south' }],
+    ['a duplicate region', { regions: ['adelaide-south', 'adelaide-south'] }],
+    ['empty regions on a scheduled series', { regions: [] }],
+    ['a missing kinds', { kinds: undefined }],
+    ['an unknown kind', { kinds: ['exercise'] }],
+    ['a duplicate kind', { kinds: ['wildlife', 'wildlife'] }],
+    ['empty kinds on a scheduled series', { kinds: [] }],
   ])('rejects %s', (_, change) => {
     expect(seriesSchema.safeParse({ ...series, ...change }).success).toBe(false)
+  })
+})
+
+describe('regionSchema and kindSchema', () => {
+  it('include statewide-roving as a region', () => {
+    expect(regionSchema.options).toContain('statewide-roving')
+  })
+
+  it('have the planned kinds', () => {
+    expect(kindSchema.options).toEqual([
+      'bushland-parks',
+      'community',
+      'wildlife',
+      'heritage',
+    ])
   })
 })
 

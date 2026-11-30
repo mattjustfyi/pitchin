@@ -83,16 +83,16 @@ Notes from profiling `data/working-bee-events-rrule.json`. These shape steps 5�
 - ✅ Add `pnpm validate:data`, which parses the source file and fails with readable errors. Run it in CI.
 - ✅ **Done when:** the current file validates, or the schema exposes real problems, which we then fix in the data.
 
-**6. Normalise the fields the filters depend on**
+**6. ✅ Normalise the fields the filters depend on**
 These move from "Future" into v1. Each new field gets added to the schema, then backfilled, then made required.
 
-- **`regions: Region[]`** (an array). A series near a boundary can be in two regions, so it isn't excluded from either search. Region values are a fixed enum, and region _groups_ such as "All Adelaide" and "All South Australia" are defined in code, not stored on events. See the open question on the region list below.
-- **`kinds: Kind[]`** (an array). The enum is `bushland-parks | community | wildlife | heritage`. Mapped from `category` and `type`.
+- ✅ **`regions: Region[]`** (an array). A series near a boundary can be in two regions, so it isn't excluded from either search. Region values are a fixed enum, and region _groups_ such as "All Adelaide" and "All South Australia" are defined in code, not stored on events. See the open question on the region list below.
+- ✅ **`kinds: Kind[]`** (an array). The enum is `bushland-parks | community | wildlife | heritage`. Mapped from `category` and `type`.
 - ✅ **`registration`**, an enum: `none | required | membership | unknown`. The original free text is kept as `registration_note` for display.
 - ✅ **`last_checked_at`** (ISO date) and **`last_checked_by`** (`bot | human`). Backfilled with the date of the bot run that produced the data (about 2026-11-19, to be confirmed) and `bot`.
 - ✅ **`link_ok: boolean`**, or a structured `source_status`. Lets us suppress bad links that `census_flags` currently records as prose.
-- **Method:** a one-off script proposes values, using Claude with `location`, `region` and `category` as input. It writes a review CSV, you check it by hand, and the approved values are written back to the source file. Use **snake_case** in the JSON to match the existing data, so `date_basis` and not `dateBasis`.
-- **Done when:** every scheduled series has non-empty `regions` and `kinds` and a `registration` value, and validation enforces this.
+- ✅ **Method:** a one-off script proposes values, using Claude with `location`, `region` and `category` as input. It writes a review CSV, you check it by hand, and the approved values are written back to the source file. Use **snake_case** in the JSON to match the existing data, so `date_basis` and not `dateBasis`.
+- ✅ **Done when:** every scheduled series has non-empty `regions` and `kinds` and a `registration` value, and validation enforces this.
 
 **7. Decide on IDs** _(design decision, record it in `docs/decisions/`)_
 
