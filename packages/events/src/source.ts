@@ -68,7 +68,14 @@ export type Kind = z.infer<typeof kindSchema>
 // don't need kinds.
 const excludedType = 'exercise'
 
+// Identifies a schedule within its series, so occurrence IDs survive
+// schedules being reordered, added or removed. Never change one once set.
+const scheduleId = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, {
+  error: 'Expected lowercase letters, digits and hyphens, such as s1',
+})
+
 const scheduleFields = {
+  schedule_id: scheduleId,
   start_time: time.nullable(),
   end_time: time.nullable(),
   label: text.optional(),
@@ -128,6 +135,18 @@ export const seriesSchema = z
   })
   // Series with schedules appear on the site, so the filters need values.
   .superRefine(({ schedules, regions, kinds, type }, ctx) => {
+    const seen = new Set<string>()
+    schedules.forEach(({ schedule_id }, index) => {
+      if (seen.has(schedule_id)) {
+        ctx.addIssue({
+          code: 'custom',
+          message: `Duplicate schedule_id "${schedule_id}"`,
+          path: ['schedules', index, 'schedule_id'],
+        })
+      }
+      seen.add(schedule_id)
+    })
+
     if (schedules.length === 0) return
     if (regions.length === 0) {
       ctx.addIssue({

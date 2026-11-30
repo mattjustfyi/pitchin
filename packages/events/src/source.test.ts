@@ -8,7 +8,7 @@ import {
   sourceFileSchema,
 } from './index.ts'
 
-const times = { start_time: '10:00', end_time: '14:00' }
+const times = { schedule_id: 's1', start_time: '10:00', end_time: '14:00' }
 const weekly = { rrule: 'FREQ=WEEKLY;BYDAY=TU', ...times }
 
 const series = {
@@ -44,6 +44,7 @@ describe('scheduleSchema', () => {
     ['a label', { ...weekly, label: 'Open day' }],
     ['duration_days', { ...weekly, duration_days: 2 }],
     ['null times', { ...weekly, start_time: null, end_time: null }],
+    ['a hyphenated schedule_id', { ...weekly, schedule_id: 'open-day' }],
   ])('accepts %s', (_, schedule) => {
     expect(scheduleSchema.parse(schedule)).toEqual(schedule)
   })
@@ -57,6 +58,10 @@ describe('scheduleSchema', () => {
     ['a time that is not HH:MM', { ...weekly, start_time: '9:00' }],
     ['a one day duration', { ...weekly, duration_days: 1 }],
     ['an unknown key', { ...weekly, lable: 'Tour' }],
+    ['a missing schedule_id', { ...weekly, schedule_id: undefined }],
+    ['an empty schedule_id', { ...weekly, schedule_id: '' }],
+    ['an uppercase schedule_id', { ...weekly, schedule_id: 'S1' }],
+    ['a schedule_id with spaces', { ...weekly, schedule_id: 'open day' }],
   ])('rejects %s', (_, schedule) => {
     expect(scheduleSchema.safeParse(schedule).success).toBe(false)
   })
@@ -114,6 +119,27 @@ describe('seriesSchema', () => {
     const walk = { ...series, type: 'exercise', kinds: [], regions: [] }
     expect(seriesSchema.safeParse(walk).error?.issues).toMatchObject([
       { path: ['regions'] },
+    ])
+  })
+
+  it('accepts several schedules with different schedule_ids', () => {
+    const shifts = {
+      ...series,
+      schedules: [
+        weekly,
+        { ...weekly, schedule_id: 's2', start_time: '13:00' },
+      ],
+    }
+    expect(seriesSchema.safeParse(shifts).success).toBe(true)
+  })
+
+  it('rejects a duplicate schedule_id within a series', () => {
+    const shifts = { ...series, schedules: [weekly, weekly] }
+    expect(seriesSchema.safeParse(shifts).error?.issues).toMatchObject([
+      {
+        message: 'Duplicate schedule_id "s1"',
+        path: ['schedules', 1, 'schedule_id'],
+      },
     ])
   })
 

@@ -94,13 +94,13 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
 - ✅ **Method:** a one-off script proposes values, using Claude with `location`, `region` and `category` as input. It writes a review CSV, you check it by hand, and the approved values are written back to the source file. Use **snake_case** in the JSON to match the existing data, so `date_basis` and not `dateBasis`.
 - ✅ **Done when:** every scheduled series has non-empty `regions` and `kinds` and a `registration` value, and validation enforces this.
 
-**7. Decide on IDs** _(design decision, record it in `docs/decisions/`)_
+**7. ✅ Decide on IDs** _(design decision, record it in `docs/decisions/`)_
 
 - The series `id` already exists (`E001`, `E003a` and so on), is unique, and is stable as long as nobody renumbers it.
 - An occurrence ID needs to tell apart several schedules on one date, such as a morning and an afternoon shift. Candidates:
   - `seriesId + date + start_time`
   - `seriesId + scheduleIndex + date`, which is fragile if schedules are reordered
-  - give each schedule its own stable `schedule_id`, then use `seriesId + scheduleId + date`
+  - ✅ give each schedule its own stable `schedule_id`, then use `seriesId + scheduleId + date`
 - Choose one. The IDs only need to stay stable from the point where something external refers to them (feedback, cancellations, links). Until then, a reasonable default is enough.
 
 **8. Generator**
