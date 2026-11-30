@@ -33,6 +33,41 @@ export const registrationSchema = z.enum([
 ])
 export type Registration = z.infer<typeof registrationSchema>
 
+// Filter regions. A series near a boundary can be in more than one. Groups
+// such as "All Adelaide" are defined in code, not stored on series.
+export const regionSchema = z.enum([
+  'adelaide-cbd-inner',
+  'adelaide-north',
+  'adelaide-north-east',
+  'adelaide-east-hills',
+  'adelaide-south',
+  'adelaide-west',
+  'adelaide-plains',
+  'barossa-mid-north',
+  'fleurieu-kangaroo-island',
+  'murraylands-riverland',
+  'limestone-coast',
+  'yorke-peninsula',
+  'eyre-western',
+  'flinders-outback',
+  // Not tied to one region; only matches "All South Australia".
+  'statewide-roving',
+])
+export type Region = z.infer<typeof regionSchema>
+
+// Filter kinds of activity. A series can be more than one.
+export const kindSchema = z.enum([
+  'bushland-parks',
+  'community',
+  'wildlife',
+  'heritage',
+])
+export type Kind = z.infer<typeof kindSchema>
+
+// Series of this type are kept in the source but left out of v1, so they
+// don't need kinds.
+const excludedType = 'exercise'
+
 const scheduleFields = {
   start_time: time.nullable(),
   end_time: time.nullable(),
@@ -57,31 +92,58 @@ export const scheduleSchema = z.union([
   rdatesScheduleSchema,
 ])
 
-export const seriesSchema = z.strictObject({
-  id: text,
-  event_name: text,
-  organisation: text,
-  dates_or_rule: text,
-  location: text,
-  region: text,
-  source_url: z.union([z.httpUrl(), z.literal('not found')], {
-    error: 'Expected an http(s) URL or "not found"',
-  }),
-  // False when source_url is known to be bad; the site hides the link.
-  link_ok: z.boolean(),
-  type: text,
-  category: text,
-  registration: registrationSchema,
-  // The original free text the registration value was derived from.
-  registration_note: text,
-  census_flags: text.nullable(),
-  // When the series was last checked against its source, and by whom.
-  last_checked_at: z.iso.date(),
-  last_checked_by: lastCheckedBySchema,
-  // Empty when there are no published or inferable dates.
-  schedules: z.array(scheduleSchema),
-  schedule_notes: text.nullable(),
-})
+const unique = <T>(items: T[]) => new Set(items).size === items.length
+
+export const seriesSchema = z
+  .strictObject({
+    id: text,
+    event_name: text,
+    organisation: text,
+    dates_or_rule: text,
+    location: text,
+    // The original free-text region the regions were derived from.
+    region: text,
+    regions: z
+      .array(regionSchema)
+      .refine(unique, { error: 'Duplicate region' }),
+    source_url: z.union([z.httpUrl(), z.literal('not found')], {
+      error: 'Expected an http(s) URL or "not found"',
+    }),
+    // False when source_url is known to be bad; the site hides the link.
+    link_ok: z.boolean(),
+    type: text,
+    // The original free-text category the kinds were derived from.
+    category: text,
+    kinds: z.array(kindSchema).refine(unique, { error: 'Duplicate kind' }),
+    registration: registrationSchema,
+    // The original free text the registration value was derived from.
+    registration_note: text,
+    census_flags: text.nullable(),
+    // When the series was last checked against its source, and by whom.
+    last_checked_at: z.iso.date(),
+    last_checked_by: lastCheckedBySchema,
+    // Empty when there are no published or inferable dates.
+    schedules: z.array(scheduleSchema),
+    schedule_notes: text.nullable(),
+  })
+  // Series with schedules appear on the site, so the filters need values.
+  .superRefine(({ schedules, regions, kinds, type }, ctx) => {
+    if (schedules.length === 0) return
+    if (regions.length === 0) {
+      ctx.addIssue({
+        code: 'custom',
+        message: 'A series with schedules needs at least one region',
+        path: ['regions'],
+      })
+    }
+    if (kinds.length === 0 && type !== excludedType) {
+      ctx.addIssue({
+        code: 'custom',
+        message: 'A series with schedules needs at least one kind',
+        path: ['kinds'],
+      })
+    }
+  })
 
 export const sourceFileSchema = z
   .array(seriesSchema)
