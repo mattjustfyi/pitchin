@@ -73,7 +73,7 @@ Notes from profiling `data/working-bee-events-rrule.json`. These shape steps 5�
 - ✅ On pull requests, also run GitHub's `dependency-review-action`, which fails if the PR adds or upgrades a dependency with a known vulnerability.
 - ✅ Add `pnpm audit --prod --audit-level=high` to CI as an experiment. If it's too noisy or blocks unrelated PRs, make it non-blocking or remove it.
 - ✅ Turn on branch protection for `main` and require CI to pass. From here on, work goes through PRs.
-- **Done when:** a PR shows a green CI check.
+- ✅ **Done when:** a PR shows a green CI check.
 
 ### Phase 1 — Data
 

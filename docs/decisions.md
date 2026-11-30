@@ -19,3 +19,7 @@ Use single quotes and no semis. This seems most common still in the industry. Si
 ## 2026-11-26: Dependency review and pnpm audit in CI
 
 Add the action to monitor new problematic dependencies to help stay on top of things. It's cheaper to solve these issues while they're in your mind/context than later. And, add the audit for now as an experiement. If it's too noisy/blocking then we'll turn it off later.
+
+## 2026-11-30: No PR requirement
+
+Claude can't do formal PR reviews only add a comment on the PR, so gating on a review would not work.
