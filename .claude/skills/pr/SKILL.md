@@ -1,6 +1,6 @@
 ---
 name: pr
-description: "Use when writing a PR body."
+description: "Use when writing a PR body or opening a PR."
 metadata:
   credits:
     skill: show-me
@@ -170,3 +170,10 @@ Only include output you actually captured. Pseudocode may describe a test, but n
 Describe whether it's a one-way or two-way door. You can walk back through two-way doors, but not one-way doors. A PR that is cheap to roll back is lower risk. Changes that involve destructive actions or hard-to-reverse decisions are one-way doors.
 
 The blast radius is the potential impact or scope of the changes introduced by this PR. Consider all possibilities. Examples are layout shift, breakages for consumers, mobile responsiveness, etc.
+
+## After opening the PR
+
+Turn on Auto-fix for it:
+
+1. Call `get_status` to find the PR this session is bound to. If it isn't the new PR, bind it with `bind_pr`.
+2. Call `set_monitor` with `auto_fix: true` and the PR's URL.
