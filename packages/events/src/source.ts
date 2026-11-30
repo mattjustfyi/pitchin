@@ -22,6 +22,17 @@ const rrule = z.string().regex(rrulePattern, {
     'Expected a weekly or monthly BYDAY rule with optional BYMONTH, such as FREQ=MONTHLY;BYDAY=-1SU',
 })
 
+export const lastCheckedBySchema = z.enum(['bot', 'human'])
+
+// Whether people must sign up before turning up.
+export const registrationSchema = z.enum([
+  'none',
+  'required',
+  'membership',
+  'unknown',
+])
+export type Registration = z.infer<typeof registrationSchema>
+
 const scheduleFields = {
   start_time: time.nullable(),
   end_time: time.nullable(),
@@ -56,10 +67,17 @@ export const seriesSchema = z.strictObject({
   source_url: z.union([z.httpUrl(), z.literal('not found')], {
     error: 'Expected an http(s) URL or "not found"',
   }),
+  // False when source_url is known to be bad; the site hides the link.
+  link_ok: z.boolean(),
   type: text,
   category: text,
-  application_required: text,
+  registration: registrationSchema,
+  // The original free text the registration value was derived from.
+  registration_note: text,
   census_flags: text.nullable(),
+  // When the series was last checked against its source, and by whom.
+  last_checked_at: z.iso.date(),
+  last_checked_by: lastCheckedBySchema,
   // Empty when there are no published or inferable dates.
   schedules: z.array(scheduleSchema),
   schedule_notes: text.nullable(),

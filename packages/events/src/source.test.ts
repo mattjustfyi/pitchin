@@ -13,10 +13,14 @@ const series = {
   location: 'Example Park',
   region: 'Adelaide metro',
   source_url: 'https://example.org/',
+  link_ok: true,
   type: 'volunteering',
   category: 'Bushcare',
-  application_required: 'not found',
+  registration: 'unknown',
+  registration_note: 'not found',
   census_flags: null,
+  last_checked_at: '2026-11-19',
+  last_checked_by: 'bot',
   schedules: [weekly],
   schedule_notes: null,
 }
@@ -69,9 +73,20 @@ describe('seriesSchema', () => {
     expect(seriesSchema.parse(series)).toEqual(series)
   })
 
+  it('accepts a human check', () => {
+    const checked = { ...series, last_checked_by: 'human' }
+    expect(seriesSchema.safeParse(checked).success).toBe(true)
+  })
+
   it('accepts a series with no schedules or source URL', () => {
     const backlog = { ...series, schedules: [], source_url: 'not found' }
     expect(seriesSchema.safeParse(backlog).success).toBe(true)
+  })
+
+  it('accepts link_ok false', () => {
+    expect(seriesSchema.safeParse({ ...series, link_ok: false }).success).toBe(
+      true,
+    )
   })
 
   it.each([
@@ -79,7 +94,20 @@ describe('seriesSchema', () => {
     ['a source_url that is not a URL', { source_url: 'see website' }],
     ['a non-http source_url', { source_url: 'mailto:a@example.org' }],
     ['a missing field', { census_flags: undefined }],
+    ['a missing link_ok', { link_ok: undefined }],
+    ['a non-boolean link_ok', { link_ok: 'false' }],
     ['an unknown key', { regions: [] }],
+    [
+      'a last_checked_at that is not a month',
+      { last_checked_at: '2026-13-40' },
+    ],
+    ['a last_checked_at that is not ISO', { last_checked_at: '19 Nov' }],
+    ['a missing last_checked_at', { last_checked_at: undefined }],
+    ['an unknown last_checked_by', { last_checked_by: 'robot' }],
+    ['a missing last_checked_by', { last_checked_by: undefined }],
+    ['an invalid registration', { registration: 'maybe' }],
+    ['a missing registration', { registration: undefined }],
+    ['the old application_required key', { application_required: 'none' }],
   ])('rejects %s', (_, change) => {
     expect(seriesSchema.safeParse({ ...series, ...change }).success).toBe(false)
   })
