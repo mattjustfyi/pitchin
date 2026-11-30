@@ -11,6 +11,8 @@
     "category": "Heritage building maintenance and conservation",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=-1SU;BYMONTH=1,2,3,4,5,6,7,8,9,10,11",
@@ -32,6 +34,8 @@
     "category": "Wetland and waterway restoration",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "Fortnightly with no anchor date published."
   },
@@ -47,6 +51,8 @@
     "category": "Bushcare (weeding, planting, park care)",
     "application_required": "none (drop-in)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=2SA;BYMONTH=2,3,4,5,6,7,8,9,10,11,12",
@@ -68,6 +74,8 @@
     "category": "Grassland weeding",
     "application_required": "none (drop-in)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TU",
@@ -89,6 +97,8 @@
     "category": "Bushcare (olive removal, planting)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "Which Thursday each month isn't published (council coordinator sets dates)."
   },
@@ -104,6 +114,8 @@
     "category": "Wetland and waterway restoration",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "Alternating Saturday/Sunday; dates set by the council coordinator."
   },
@@ -119,6 +131,8 @@
     "category": "Heritage site volunteering (museum, re-enactment)",
     "application_required": "membership/form required",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Open day",
@@ -147,6 +161,8 @@
     "category": "Wildlife / environment monitoring (water quality)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -162,6 +178,8 @@
     "category": "Bushcare (weeding, seed collection, planting, trail upkeep)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TH",
@@ -183,6 +201,8 @@
     "category": "Bushcare (weeding, planting)",
     "application_required": "none (drop-in)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1TH,3TH,-1SU;BYMONTH=2,3,4,5,6,7,8,9,10,11,12",
@@ -204,6 +224,8 @@
     "category": "Coastal and dune care",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TU",
@@ -225,6 +247,8 @@
     "category": "Bushcare (weeding, planting, watering)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -240,6 +264,8 @@
     "category": "Coastal and dune care (revegetation, seed collecting, weeding, rubbish)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "3rd Sunday",
@@ -268,6 +294,8 @@
     "category": "Bushcare and habitat protection (coastal reserve)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -283,6 +311,8 @@
     "category": "Bushcare (weeding, trail maintenance, planting)",
     "application_required": "none (drop-in) - page gives the meeting point with no registration requirement; chair contact email listed",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1SU;BYMONTH=2,3,4,5,6,7,8,9,10,11,12",
@@ -304,6 +334,8 @@
     "category": "Fish and marine habitat restoration (shellfish, seagrass, shorelines)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -319,6 +351,8 @@
     "category": "Arboretum care and guiding",
     "application_required": "membership/form required",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -334,6 +368,8 @@
     "category": "Coastal and dune care",
     "application_required": "register or contact first (email for work days; locals can adopt an area)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=MO",
@@ -355,6 +391,8 @@
     "category": "Coastal and dune care (propagation, weeding, revegetation)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "1st Thursday",
@@ -389,6 +427,8 @@
     "category": "Coastal and dune care (planting, weeding, watering)",
     "application_required": "not found (listing says all welcome, no fees)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -404,6 +444,8 @@
     "category": "Bushcare (weeding, revegetation, seed collection, bird ID, heritage)",
     "application_required": "none (drop-in)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Wednesday",
@@ -432,6 +474,8 @@
     "category": "Bushcare (woody weed control, olive removal, revegetation)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TU,SA",
@@ -453,6 +497,8 @@
     "category": "Trail building and maintenance (MTB)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -468,6 +514,8 @@
     "category": "Wetland and waterway restoration",
     "application_required": "membership/form required",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TH",
@@ -489,6 +537,8 @@
     "category": "Bushcare (replanting, understorey maintenance)",
     "application_required": "membership/form required (register through the Carrick Hill Volunteer Hub; training given)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "Which Sunday each month isn't published."
   },
@@ -504,6 +554,8 @@
     "category": "Wetland and waterway restoration (planting, watering, weeding, open days, tours)",
     "application_required": "register or contact first (contact Mitcham council or wetland manager; SA Community lists an annual membership fee)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TU",
@@ -525,6 +577,8 @@
     "category": "Bushcare (weeding, planting)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -540,6 +594,8 @@
     "category": "Wetland and waterway restoration",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Working bee",
@@ -568,6 +624,8 @@
     "category": "Bushcare (understorey care, mulching, weeding, planting)",
     "application_required": "none (drop-in)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=2SU",
@@ -589,6 +647,8 @@
     "category": "Local greening and planting (verge gardens)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -604,6 +664,8 @@
     "category": "Bushcare (woody weed removal, seed collection, revegetation, monitoring)",
     "application_required": "register or contact first (contact the organiser; membership $10/yr; listing says the public is welcome)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -634,6 +696,8 @@
     "category": "Group walk",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TH",
@@ -655,6 +719,8 @@
     "category": "Native plant nursery and revegetation",
     "application_required": "register or contact first (council program coordinator)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "Quarterly calendar is not public."
   },
@@ -670,6 +736,8 @@
     "category": "Community environment centre (centre, events, citizen science roles)",
     "application_required": "membership/form required (application form and Working with Children Check)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -685,6 +753,8 @@
     "category": "Fish and marine habitat restoration (shellfish, seagrass, shorelines)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -700,6 +770,8 @@
     "category": "Bushcare (planting, habitat) and environmental advocacy",
     "application_required": "not found (join the email list for activity notices)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -715,6 +787,8 @@
     "category": "Coastal and dune care (weeding, planting, rubbish, bird and plant recording)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=MO",
@@ -736,6 +810,8 @@
     "category": "Coastal and dune care (planting)",
     "application_required": "register or contact first (public events booked on Humanitix)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -751,6 +827,8 @@
     "category": "Trail building and maintenance",
     "application_required": "register or contact first (new members welcome, no fees)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=3SU",
@@ -772,6 +850,8 @@
     "category": "Bushcare (weeding, native garden, propagation)",
     "application_required": "not found (no join rule on FoP page; propagation group times advised by group leader, Mellor Patch volunteers receive training; email and phone listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Weeding group",
@@ -806,6 +886,8 @@
     "category": "Trail building and maintenance (MTB)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -821,6 +903,8 @@
     "category": "Wetland and waterway restoration",
     "application_required": "not found (council page with contact details is offline)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -836,6 +920,8 @@
     "category": "Trail building and maintenance (MTB)",
     "application_required": "not found (FoP page lists phone and email only)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -851,6 +937,8 @@
     "category": "Community gardening",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -866,6 +954,8 @@
     "category": "Bushcare (planting, weeding, mulching, watering)",
     "application_required": "register or contact first (coordinator email listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=MO",
@@ -887,6 +977,8 @@
     "category": "Bushcare (planting, weed control, plant ID, grassy woodland restoration)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -902,6 +994,8 @@
     "category": "Wetland and waterway restoration (creek planting, mulching, bee hotels)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -917,6 +1011,8 @@
     "category": "Sustainability workshops (not a working-bee group)",
     "application_required": "register or contact first (bookings)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -932,6 +1028,8 @@
     "category": "Community environment centre",
     "application_required": "register or contact first (contact the coordinator)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -947,6 +1045,8 @@
     "category": "Taster volunteering and group matching",
     "application_required": "register or contact first (bookings via Humanitix)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -962,6 +1062,8 @@
     "category": "Heritage site volunteering (tours, restoration)",
     "application_required": "membership/form required (written volunteer application with two referees, DCSI clearance and first aid certificate; training given; 3-month probation; roster set by the committee)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -977,6 +1079,8 @@
     "category": "Heritage museum volunteering (tram operations, restoration)",
     "application_required": "membership/form required ($80/yr membership, 15+; traffic duties 18+)",
     "census_flags": "R ?",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=SU",
@@ -998,6 +1102,8 @@
     "category": "Community gardening",
     "application_required": "membership/form required (council page says membership required; tools and guidance provided)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Gardeners on site",
@@ -1020,6 +1126,8 @@
     "category": "Community gardening (out of scope: Queensland)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1035,6 +1143,8 @@
     "category": "Community gardening",
     "application_required": "membership/form required",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1050,6 +1160,8 @@
     "category": "Community gardening",
     "application_required": "membership/form required (annual membership fee; community plots also open to non-members)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TH,SA",
@@ -1071,6 +1183,8 @@
     "category": "Community gardening and urban biodiversity",
     "application_required": "not found (listing says free and open to meet new people; membership available)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "Alternate Fridays needs an anchor date."
   },
@@ -1086,6 +1200,8 @@
     "category": "Community gardening",
     "application_required": "membership/form required (plot holder or Friend of the Goody Patch fee; open to local residents)",
     "census_flags": "?",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Working bee",
@@ -1108,6 +1224,8 @@
     "category": "Repairing household items (repair cafe)",
     "application_required": "register or contact first (to volunteer as a repairer, contact the cafe)",
     "census_flags": "O",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=-1SU",
@@ -1129,6 +1247,8 @@
     "category": "Repairing household items (repair cafe)",
     "application_required": "register or contact first (to volunteer as a repairer, contact the cafe)",
     "census_flags": "O",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=2SU",
@@ -1150,6 +1270,8 @@
     "category": "Repairing household items (repair cafe)",
     "application_required": "register or contact first (to volunteer as a repairer, contact the cafe)",
     "census_flags": "O",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=-1SA;BYMONTH=1,2,3,4,5,6,7,8,9,10,11",
@@ -1171,6 +1293,8 @@
     "category": "Food rescue market (stocking shelves, customer service)",
     "application_required": "register or contact first (apply via OzHarvest volunteer portal)",
     "census_flags": "O",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Market",
@@ -1199,6 +1323,8 @@
     "category": "Bushcare (weeding)",
     "application_required": "none (drop-in)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Weekly",
@@ -1227,6 +1353,8 @@
     "category": "Bushcare (weeding)",
     "application_required": "none (drop-in)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -1252,6 +1380,8 @@
     "category": "Bushcare (habitat restoration, weeding)",
     "application_required": "register or contact first (online registration recommended, open to everyone, free)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -1283,6 +1413,8 @@
     "category": "Bushcare (weed removal, grassy woodland restoration)",
     "application_required": "register or contact first (online registration recommended, open to everyone, free)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -1306,6 +1438,8 @@
     "category": "Bushcare (habitat restoration)",
     "application_required": "register or contact first (online registration recommended, open to everyone, free)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -1329,6 +1463,8 @@
     "category": "Bushcare (weeding)",
     "application_required": "register or contact first (online registration recommended, open to everyone, free)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -1353,6 +1489,8 @@
     "category": "Bushcare (habitat restoration)",
     "application_required": "register or contact first (online registration recommended, open to everyone, free)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -1377,6 +1515,8 @@
     "category": "Bushcare",
     "application_required": "register or contact first (online registration recommended, open to everyone, free)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -1400,6 +1540,8 @@
     "category": "Bushcare (habitat restoration)",
     "application_required": "register or contact first (online registration recommended, open to everyone, free)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -1424,6 +1566,8 @@
     "category": "Bushcare (revegetation, bandicoot habitat)",
     "application_required": "membership/form required (membership form emailed to the group)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=-1SA;BYMONTH=1,2,3,4,5,6,7,8,9,10,11",
@@ -1445,6 +1589,8 @@
     "category": "Bushcare (southern brown bandicoot habitat)",
     "application_required": "membership/form required (membership form emailed to the group)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=FR",
@@ -1466,6 +1612,8 @@
     "category": "Bushcare / landcare demonstration site",
     "application_required": "register or contact first (email before coming)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=3SU",
@@ -1487,6 +1635,8 @@
     "category": "Bushcare (park maintenance, heritage research)",
     "application_required": "membership/form required (membership form plus DEW Volunteer Registration Form)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1502,6 +1652,8 @@
     "category": "Bushcare (weeding, revegetation, heritage restoration)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1517,6 +1669,8 @@
     "category": "Bushcare (weeding, bandicoot monitoring)",
     "application_required": "register or contact first (email or Facebook)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TU,FR",
@@ -1538,6 +1692,8 @@
     "category": "Bushcare (weeding, propagation, revegetation, trail and creek work)",
     "application_required": "not found (FoP page says interested people meet 1st Sunday 10am, no join rule stated; email and phone listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1SU",
@@ -1559,6 +1715,8 @@
     "category": "Bushcare (park care)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1574,6 +1732,8 @@
     "category": "Bushcare (olive, boneseed and ash removal, grassy woodland restoration)",
     "application_required": "not found (group says it welcomes new members; contact by email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "1st Saturday",
@@ -1602,6 +1762,8 @@
     "category": "Bushcare (weed control, seed collection, flora recording, track maintenance)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "Fortnightly, alternating Saturday/Sunday; no anchor date."
   },
@@ -1617,6 +1779,8 @@
     "category": "Heritage site volunteering (house, Victorian garden)",
     "application_required": "register or contact first (email the Friends to find out more; no experience needed for the garden team)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Garden team",
@@ -1645,6 +1809,8 @@
     "category": "Bushcare (weed control, revegetation, monitoring, trails)",
     "application_required": "register or contact first (new members welcome; contact by email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1TH,3SA",
@@ -1666,6 +1832,8 @@
     "category": "Bushcare (remnant vegetation care)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1681,6 +1849,8 @@
     "category": "Bushcare (weed control, propagation, trail maintenance)",
     "application_required": "register or contact first (new volunteers welcome; contact by email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "'1st or 3rd Sunday' is ambiguous."
   },
@@ -1696,6 +1866,8 @@
     "category": "Bushcare (weeding, Tree Heath removal, monitoring)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1711,6 +1883,8 @@
     "category": "Wetland and waterway restoration",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -1734,6 +1908,8 @@
     "category": "Bushcare (weed control, ecological restoration)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1FR",
@@ -1755,6 +1931,8 @@
     "category": "Bushcare and park monitoring",
     "application_required": "not found (FoP page lists phone and email only)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1770,6 +1948,8 @@
     "category": "Bushcare (weeding, planting, park care)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=3SU,-1TH;BYMONTH=2,3,4,5,6,7,8,9,10,11,12",
@@ -1791,6 +1971,8 @@
     "category": "Bushcare (bushland regeneration)",
     "application_required": "none (volunteers welcome, no experience or fees; SA Community updated Oct 2026)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=3SU;BYMONTH=2,3,4,5,6,7,8,9,10,11,12",
@@ -1812,6 +1994,8 @@
     "category": "Wildlife park volunteering (animal care, grounds, bushcare, visitors)",
     "application_required": "membership/form required (18+, $10/yr membership, $40 uniform deposit, induction)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1827,6 +2011,8 @@
     "category": "Bushcare (National Trust reserve working bee)",
     "application_required": "not found (PDF lists times and meeting points only; reserves closed on total fire ban days)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1SU",
@@ -1848,6 +2034,8 @@
     "category": "Bushcare (National Trust reserve working bee)",
     "application_required": "not found (PDF lists times and meeting points only; reserves closed on total fire ban days)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1TU",
@@ -1869,6 +2057,8 @@
     "category": "Wetland and waterway restoration",
     "application_required": "membership/form required",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1884,6 +2074,8 @@
     "category": "Wetland and waterway restoration (weed removal, riparian rehabilitation)",
     "application_required": "none (site says everyone welcome; join the mailing list for dates)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1899,6 +2091,8 @@
     "category": "Wetland and waterway restoration (catchment care)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1914,6 +2108,8 @@
     "category": "Native plant nursery",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1929,6 +2125,8 @@
     "category": "Bushcare (weeding, planting, park care)",
     "application_required": "not found (contact by email or Facebook)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1SU",
@@ -1950,6 +2148,8 @@
     "category": "Bushcare (weeding, planting, park care)",
     "application_required": "not found (contact by email or Facebook)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=4SU",
@@ -1971,6 +2171,8 @@
     "category": "Bushcare (woody weed control, revegetation)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -1986,6 +2188,8 @@
     "category": "Landcare (remnant vegetation protection, landholder-focused)",
     "application_required": "membership/form required (membership fee)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2001,6 +2205,8 @@
     "category": "Native plant propagation and bandicoot monitoring",
     "application_required": "not found",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2016,6 +2222,8 @@
     "category": "Revegetation and planting",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2031,6 +2239,8 @@
     "category": "Bushcare (planting, bee hotels, community education)",
     "application_required": "not found (contact by email; 3 active members)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2046,6 +2256,8 @@
     "category": "Bushcare (roadside and private-land restoration)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "'Usually Sunday'; which Sunday each month isn't published."
   },
@@ -2061,6 +2273,8 @@
     "category": "Revegetation, watercourse rehabilitation, pest management (landholder-focused)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2076,6 +2290,8 @@
     "category": "Landcare (conservation)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2091,6 +2307,8 @@
     "category": "Bushcare / creek care (unconfirmed)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2106,6 +2324,8 @@
     "category": "Community environment centre",
     "application_required": "membership/form required (volunteer sign-up form)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2121,6 +2341,8 @@
     "category": "Native plant nursery and revegetation (former Goolwa to Wellington LAP)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2136,6 +2358,8 @@
     "category": "Trail building and maintenance (MTB club)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2151,6 +2375,8 @@
     "category": "Coastal and dune care",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "2nd Wednesday",
@@ -2179,6 +2405,8 @@
     "category": "Community environment centre",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1FR",
@@ -2200,6 +2428,8 @@
     "category": "Bushcare (weeding, planting, park care)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2215,6 +2445,8 @@
     "category": "Wetland and waterway restoration (weeding, propagation, planting)",
     "application_required": "register or contact first (apply via SEEK Volunteer / Southern Volunteering)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2230,6 +2462,8 @@
     "category": "Wetland and waterway restoration (estuary care)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2245,6 +2479,8 @@
     "category": "Landcare (landholder support, not public working bees)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2260,6 +2496,8 @@
     "category": "Bushcare (weeding, planting, park care)",
     "application_required": "register or contact first (phone the coordinator for information)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TU",
@@ -2281,6 +2519,8 @@
     "category": "Coastal and dune care",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2296,6 +2536,8 @@
     "category": "Advocacy and heritage (no working bees found)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2311,6 +2553,8 @@
     "category": "Bushcare (incl. bandicoot monitoring)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2326,6 +2570,8 @@
     "category": "Bushcare (revegetation, weeds, trail monitoring)",
     "application_required": "register or contact first (register interest on NPWS Rosterfy; no fee)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=3SU",
@@ -2347,6 +2593,8 @@
     "category": "Bushcare (mallee heath conservation)",
     "application_required": "register or contact first (listing: contact us to join a working bee)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Friday morning",
@@ -2375,6 +2623,8 @@
     "category": "Bushcare (weeding, planting, penguin habitat)",
     "application_required": "not found (article says volunteers of all backgrounds welcome; contact via email or Facebook)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=WE",
@@ -2396,6 +2646,8 @@
     "category": "Bushcare (weed mapping and removal, monitoring)",
     "application_required": "register or contact first (email to say you are coming; no skills needed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=3SA",
@@ -2417,6 +2669,8 @@
     "category": "Bushcare (park care)",
     "application_required": "register or contact first (group always keen to welcome new members; working bee falls on 1st Saturday or Sunday, so contact for the date; email listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "'1st Saturday or Sunday'; sources disagree on day and time."
   },
@@ -2432,6 +2686,8 @@
     "category": "Bushcare (park care)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2447,6 +2703,8 @@
     "category": "Wetland and waterway restoration (swamp weeding, enrichment planting, monitoring)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2462,6 +2720,8 @@
     "category": "Native garden reserve care (weeding, plant labelling, maintenance)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=MO",
@@ -2483,6 +2743,8 @@
     "category": "Coastal and dune care (revegetation, propagation)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2498,6 +2760,8 @@
     "category": "Native plant nursery and revegetation",
     "application_required": "none (listing says all welcome; annual membership available)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Working bee",
@@ -2526,6 +2790,8 @@
     "category": "Native plant nursery and foreshore revegetation",
     "application_required": "none (people of any age with an interest in plants are welcome)",
     "census_flags": "?",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TU,TH",
@@ -2547,6 +2813,8 @@
     "category": "Biodiversity network / umbrella group",
     "application_required": "membership/form required (free membership via the group website; event registration per event)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2562,6 +2830,8 @@
     "category": "Wetland and waterway restoration (olive removal, creek planting)",
     "application_required": "register or contact first (free tickets via Eventbrite / Humanitix)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2577,6 +2847,8 @@
     "category": "Community environment centre (supports local action groups)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2592,6 +2864,8 @@
     "category": "Landcare (farmer/landholder group)",
     "application_required": "membership/form required (membership fee)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=3WE",
@@ -2613,6 +2887,8 @@
     "category": "Coastal and dune care",
     "application_required": "register or contact first (contact the coordinator via SA Community listing)",
     "census_flags": "SA Community record is Coast Care - Maslin Beach (last updated 2023); matched to MBCA Landcare row",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TH,SA",
@@ -2634,6 +2910,8 @@
     "category": "Wildlife / environment monitoring",
     "application_required": "register or contact first (volunteer group with Flinders University BirdLab; recruits trained)",
     "census_flags": "C",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2649,6 +2927,8 @@
     "category": "Wildlife / environment monitoring",
     "application_required": "not found",
     "census_flags": "C",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2664,6 +2944,8 @@
     "category": "Heritage railway operations",
     "application_required": "membership/form required (email the HR Manager; training provided)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2679,6 +2961,8 @@
     "category": "Heritage site volunteering",
     "application_required": "membership/form required (apply online; National Police Certificate and driver licence required; training given)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=WE,SU",
@@ -2700,6 +2984,8 @@
     "category": "Heritage vessel and centre volunteering",
     "application_required": "membership/form required (join the Friends and register with Alexandrina Council)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2715,6 +3001,8 @@
     "category": "Bushcare (replanting, weeding, mulching, bulb weed removal)",
     "application_required": "none (drop-in; bring gloves, trowel and drink)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2730,6 +3018,8 @@
     "category": "Bushcare (former sand mine rehabilitation, weed control, tracks)",
     "application_required": "register or contact first (email the group)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TH;BYMONTH=3,4,5,6,7,8,9,10,11",
@@ -2751,6 +3041,8 @@
     "category": "Revegetation corridor",
     "application_required": "register or contact first (listing says volunteers welcome; contact the chair)",
     "census_flags": "SA Community record last updated 2022",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2766,6 +3058,8 @@
     "category": "Bushcare (weed and vermin control, surveys, revegetation, seed collection)",
     "application_required": "none (drop-in; group site says come to a few activities before joining, $5 membership)",
     "census_flags": "SA Community updated Mar 2023; group site last updated around 2008",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=2SA;BYMONTH=2,3,4,5,6,7,8,9,10,11,12",
@@ -2787,6 +3081,8 @@
     "category": "Bushcare (weed control, water quality monitoring, flora and fauna surveys)",
     "application_required": "register or contact first (membership not needed for working bees; contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2802,6 +3098,8 @@
     "category": "Reserve care (bushland and heritage trails)",
     "application_required": "register or contact first (contact via Light Regional Council, website or phone)",
     "census_flags": "group website thepineskapunda.com.au now redirects to its Facebook page (not read)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2817,6 +3115,8 @@
     "category": "Heritage museum volunteering",
     "application_required": "register or contact first (contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=3SU",
@@ -2838,6 +3138,8 @@
     "category": "Native plant nursery and botanic garden care",
     "application_required": "register or contact first (council-run site; contact the nursery or NRC coordinator)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TU,TH",
@@ -2864,6 +3166,8 @@
     "category": "Native plant nursery and environmental advocacy",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2879,6 +3183,8 @@
     "category": "Revegetation (tree planting) and landholder advice",
     "application_required": "register or contact first (phone contacts listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2894,6 +3200,8 @@
     "category": "Wetland and waterway restoration (riparian planting)",
     "application_required": "register or contact first (free registration on Humanitix)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2909,6 +3217,8 @@
     "category": "Coastal habitat care (weeding, rubbish removal, revegetation)",
     "application_required": "none (site says everyone is welcome; morning tea provided)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "Roughly fortnightly with no regular pattern; next date is the 23 Nov mudflat special (see E143b)."
   },
@@ -2924,6 +3234,8 @@
     "category": "Wildlife / environment monitoring (mudflat invertebrates, shorebirds)",
     "application_required": "none (no experience needed; bring waterproof boots)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -2947,6 +3259,8 @@
     "category": "Park care and heritage restoration",
     "application_required": "register or contact first (new members welcome; contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2962,6 +3276,8 @@
     "category": "Bushcare (park care)",
     "application_required": "not found (contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -2977,6 +3293,8 @@
     "category": "Bushcare (weed control, mapping, school education)",
     "application_required": "register or contact first (email the secretary)",
     "census_flags": "SA Community updated Aug 2022",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=2SA,4SA",
@@ -2998,6 +3316,8 @@
     "category": "Wetland and waterway restoration (feral tree removal, revegetation)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3013,6 +3333,8 @@
     "category": "Landcare (grassy woodland protection, feral control education)",
     "application_required": "register or contact first (email listed; group website no longer resolves)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3028,6 +3350,8 @@
     "category": "Revegetation on farms (schools and farmers)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3043,6 +3367,8 @@
     "category": "Bushcare (propagation, planting, trail clearing, heritage and maritime artefact care)",
     "application_required": "register or contact first (phone or email listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=3TU",
@@ -3064,6 +3390,8 @@
     "category": "Island and park care",
     "application_required": "not found (contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3079,6 +3407,8 @@
     "category": "Coastal and dune care (revegetation, nursery, feral animal control, tracks)",
     "application_required": "register or contact first (contact person listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3094,6 +3424,8 @@
     "category": "Bushcare (woody weed control)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3109,6 +3441,8 @@
     "category": "Community nature projects (progress association)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3124,6 +3458,8 @@
     "category": "Wildlife / environment monitoring (beach-nesting birds, signs and fencing)",
     "application_required": "register or contact first (register interest with the regional volunteer coordinator)",
     "census_flags": "C",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3139,6 +3475,8 @@
     "category": "Park care and heritage restoration (multi-day)",
     "application_required": "membership/form required (members attend working weeks; new members welcome)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3154,6 +3492,8 @@
     "category": "Park care (multi-day working bee)",
     "application_required": "register or contact first (email the named coordinator to express interest)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3169,6 +3509,8 @@
     "category": "Revegetation (local-seed plantings)",
     "application_required": "register or contact first (email the named coordinator to express interest)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3184,6 +3526,8 @@
     "category": "Heritage / site restoration",
     "application_required": "register or contact first (email the named coordinator to join the team)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3199,6 +3543,8 @@
     "category": "Park care (tracks, weeds, heritage huts, monitoring)",
     "application_required": "register or contact first (contact by phone or email)",
     "census_flags": "activity list from 2014 article",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3214,6 +3560,8 @@
     "category": "Park care",
     "application_required": "not found (contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3229,6 +3577,8 @@
     "category": "Wildlife / environment monitoring and habitat protection",
     "application_required": "membership/form required (members act as reserve stewards; contact by email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3244,6 +3594,8 @@
     "category": "Trail building and maintenance (MTB)",
     "application_required": "not found",
     "census_flags": "own domain bikemelrose.com.au is now a parked page",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3259,6 +3611,8 @@
     "category": "Heritage railway operations and restoration",
     "application_required": "membership/form required (online volunteer application; membership form)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3274,6 +3628,8 @@
     "category": "Park care, heritage maintenance and bird surveys (multi-day)",
     "application_required": "register or contact first (new members welcome; contact by email or phone)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3289,6 +3645,8 @@
     "category": "Wetland and spring conservation (fencing, monitoring, surveys; multi-day)",
     "application_required": "register or contact first (contact form / phone listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3304,6 +3662,8 @@
     "category": "Bushcare (weeds, creek rehabilitation, seed collection)",
     "application_required": "register or contact first (contact via Coober Pedy council email or phone)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3319,6 +3679,8 @@
     "category": "Wildlife / environment monitoring (pitfall trapping)",
     "application_required": "membership/form required (volunteer enquiry form; places limited, preference for science students or experienced volunteers)",
     "census_flags": "source volunteering page now returns Page Not Found (checked 19 Nov 2026); site Support Us menu lists only Donate, Sponsor and Internships (2026 internship applications closed). Details may be out of date",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3334,6 +3696,8 @@
     "category": "Reserve maintenance and feral animal control",
     "application_required": "register or contact first (volunteer enquiry form)",
     "census_flags": "source volunteering page now returns Page Not Found (checked 19 Nov 2026); site Support Us menu lists only Donate, Sponsor and Internships (2026 internship applications closed). Details may be out of date",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3349,6 +3713,8 @@
     "category": "Reserve care and fauna monitoring",
     "application_required": "register or contact first (email listed; reserve access only via Friends activities)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3364,6 +3730,8 @@
     "category": "Landcare (no details listed)",
     "application_required": "not found",
     "census_flags": "LASA listing is empty (no description or contacts)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3379,6 +3747,8 @@
     "category": "Park care (fence maintenance, revegetation, surveys, clean-ups)",
     "application_required": "register or contact first (contact the president or secretary)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3394,6 +3764,8 @@
     "category": "Park care",
     "application_required": "not found (contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3409,6 +3781,8 @@
     "category": "Coastal and dune care",
     "application_required": "not found (contact person listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3424,6 +3798,8 @@
     "category": "Botanical surveys (remote multi-day field trips)",
     "application_required": "membership/form required (attend a general meeting as a visitor, then join; email the secretary)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3439,6 +3815,8 @@
     "category": "Coastal and dune care (revegetation, erosion control, access management)",
     "application_required": "none (drop-in; BYO gloves and morning tea)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3454,6 +3832,8 @@
     "category": "Coastal revegetation (community planting day)",
     "application_required": "none (drop-in; BYO gloves, bucket, shovel)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3469,6 +3849,8 @@
     "category": "Bushcare (revegetation, weeds, trail upkeep)",
     "application_required": "membership/form required (membership form emailed to the group; new members welcome)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3484,6 +3866,8 @@
     "category": "Park care",
     "application_required": "not found (contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3499,6 +3883,8 @@
     "category": "Park care (pest plant and animal control)",
     "application_required": "register or contact first (no specialist knowledge needed; phone or email listed)",
     "census_flags": "listed group website fwcp.org now redirects to an unrelated site; do not link",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3514,6 +3900,8 @@
     "category": "Native plant nursery (now Tanderra Native Nursery)",
     "application_required": "register or contact first (listing says volunteers welcome)",
     "census_flags": "SA Community updated Mar 2023",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Nursery",
@@ -3542,6 +3930,8 @@
     "category": "Heritage site volunteering",
     "application_required": "not found (contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3557,6 +3947,8 @@
     "category": "Island park care",
     "application_required": "not found (contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3572,6 +3964,8 @@
     "category": "Heritage restoration and park care (weekend camps)",
     "application_required": "register or contact first (phone contacts listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=-1SA;BYMONTH=3,4,5,6,7,8,9,10,11",
@@ -3594,6 +3988,8 @@
     "category": "Permaculture, revegetation and community education",
     "application_required": "not found",
     "census_flags": "group website blocks automated reading",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3609,6 +4005,8 @@
     "category": "Coastal and bushland park care",
     "application_required": "none (listing says everyone is welcome at working bees; contact by phone or email for details)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3624,6 +4022,8 @@
     "category": "Bushcare (revegetation, weed control)",
     "application_required": "register or contact first (email the group)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3639,6 +4039,8 @@
     "category": "Bushcare and park infrastructure",
     "application_required": "register or contact first (email listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3654,6 +4056,8 @@
     "category": "Wildlife rescue",
     "application_required": "membership/form required (contact for membership and volunteering; carers mentored)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3669,6 +4073,8 @@
     "category": "Private-land conservation",
     "application_required": "membership/form required (landholder program; 80 member properties)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3684,6 +4090,8 @@
     "category": "Town gardens and amenity (progress association)",
     "application_required": "membership/form required (membership fees apply)",
     "census_flags": "?",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3699,6 +4107,8 @@
     "category": "Revegetation and weed control (also citizen science)",
     "application_required": "register or contact first (new members welcome; contact the secretary)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3714,6 +4124,8 @@
     "category": "Trail building and maintenance (native planting, weed control, bush foods garden)",
     "application_required": "none (listing says helpers are welcome at any time)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=FR",
@@ -3735,6 +4147,8 @@
     "category": "Wetland and waterway restoration (weed control, bird and acoustic monitoring)",
     "application_required": "membership/form required (online membership form)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3750,6 +4164,8 @@
     "category": "Bushcare (park care, trails and interpretive signs)",
     "application_required": "register or contact first (new members welcome; phone or email listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3765,6 +4181,8 @@
     "category": "Coastal and dune care (tracks, fencing, weeds, planting)",
     "application_required": "register or contact first (phone or email listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3780,6 +4198,8 @@
     "category": "Native plant nursery and coastal care",
     "application_required": "none (group invites people to join; contact form on website)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TU",
@@ -3801,6 +4221,8 @@
     "category": "Coastal and dune care (bird surveys, beach clean-ups, revegetation)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=-1SU",
@@ -3822,6 +4244,8 @@
     "category": "Bushcare (weed control, planting, track maintenance)",
     "application_required": "register or contact first (phone the coordinator the day before)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1SA",
@@ -3843,6 +4267,8 @@
     "category": "Bushcare (biological weed control, rabbit and weed mapping, trail care)",
     "application_required": "register or contact first (phone or email listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=3SU;BYMONTH=2,3,4,5,6,7,8,9,10,11",
@@ -3864,6 +4290,8 @@
     "category": "Park care",
     "application_required": "not found (contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3879,6 +4307,8 @@
     "category": "Wildlife rescue",
     "application_required": "register or contact first (contact the rescue coordinator)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3894,6 +4324,8 @@
     "category": "Wildlife / environment monitoring (beach citizen science)",
     "application_required": "membership/form required ($20/yr Holdfast Limestone Coast membership, online form plus EFT; required for all volunteer and citizen-science activities)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3909,6 +4341,8 @@
     "category": "Guided coastal walk with community seasonal data collection (with Burrandies Aboriginal Corporation and Limestone Coast Landscape Board)",
     "application_required": "register or contact first (tickets via the event page)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -3932,6 +4366,8 @@
     "category": "Wildlife / environment monitoring (shorebird nest protection, wader banding)",
     "application_required": "register or contact first (phone the team on Tuesday evening)",
     "census_flags": "C",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3947,6 +4383,8 @@
     "category": "Park care (surveys, trails, heritage, planting)",
     "application_required": "membership/form required ($10 per year individual, family or group)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3962,6 +4400,8 @@
     "category": "Reserve maintenance and wildlife habitat care",
     "application_required": "register or contact first (register in advance with the head ranger)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=2SA;BYMONTH=1,2,3,4,6,7,8,9,10,11,12",
@@ -3984,6 +4424,8 @@
     "category": "Reserve maintenance and wildlife habitat care",
     "application_required": "register or contact first (register in advance with the head ranger)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -3999,6 +4441,8 @@
     "category": "Native plant nursery and riverine restoration",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4014,6 +4458,8 @@
     "category": "Park care and heritage restoration (wombat habitat)",
     "application_required": "register or contact first (phone or email listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4029,6 +4475,8 @@
     "category": "Bushcare (park care)",
     "application_required": "not found",
     "census_flags": "? no group page found in the Friends of Parks directory",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4044,6 +4492,8 @@
     "category": "Wetland and waterway restoration",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4059,6 +4509,8 @@
     "category": "Duplicate entry (now Second Nature Conservancy)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4074,6 +4526,8 @@
     "category": "Local action planning (landholder workshops)",
     "application_required": "register or contact first (event registration on Humanitix)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4089,6 +4543,8 @@
     "category": "Park care (trails, heritage hut, campsites)",
     "application_required": "none (listing says everyone is welcome at meetings; contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4104,6 +4560,8 @@
     "category": "Wildlife / environment monitoring and park care",
     "application_required": "not found (no phone or email on FoP page; group website only runs an oral-history and artefact-photo project)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4119,6 +4577,8 @@
     "category": "Revegetation, native nursery and nature education",
     "application_required": "none (free membership; events open to the public)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4134,6 +4594,8 @@
     "category": "Community floodplain education (not a working bee)",
     "application_required": "not found",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4149,6 +4611,8 @@
     "category": "Wetland and waterway restoration (pest control, threatened species, schools)",
     "application_required": "not found",
     "census_flags": "only source is a 2019 annual report",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4164,6 +4628,8 @@
     "category": "Park care (revegetation, weeds, tracks, surveys)",
     "application_required": "register or contact first (new members welcome; email or phone listed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4179,6 +4645,8 @@
     "category": "Park care (trails, orienteering courses)",
     "application_required": "not found (contact by phone or email)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4194,6 +4662,8 @@
     "category": "Reserve maintenance and wildlife monitoring (remote, multi-day)",
     "application_required": "register or contact first (contact the reserve; volunteers of all ages welcome)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4209,6 +4679,8 @@
     "category": "Community riverfront and reserve care",
     "application_required": "membership/form required (members must be local or have a strong link to the towns; email to join the mailing list)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4224,6 +4696,8 @@
     "category": "Bushcare (weeding, planting, park care)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4239,6 +4713,8 @@
     "category": "Bushcare (weeding, planting, park care)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4254,6 +4730,8 @@
     "category": "Planting, wetland restoration and surveys",
     "application_required": "register or contact first (sign up for updates / book each event online)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4269,6 +4747,8 @@
     "category": "Wildlife / environment monitoring (vegetation and bird surveys)",
     "application_required": "register or contact first (volunteer enquiry via the NCS)",
     "census_flags": "C",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4284,6 +4764,8 @@
     "category": "Conservation land management on nature reserves",
     "application_required": "membership/form required (register as a volunteer through MyImpact; uniform, insurance and training provided)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4299,6 +4781,8 @@
     "category": "Community planting day",
     "application_required": "register or contact first (free, registration required)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4314,6 +4798,8 @@
     "category": "Ranger support (visitor engagement, conservation activities)",
     "application_required": "membership/form required (online application, 18+, first aid certificate, induction; checks as required)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4329,6 +4815,8 @@
     "category": "Campground hosting (visitor information)",
     "application_required": "membership/form required (online application; placements by suitability and availability)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4344,6 +4832,8 @@
     "category": "Trail building and maintenance",
     "application_required": "register or contact first (contact the Trail Development Committee; training, insurance and expenses provided)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4359,6 +4849,8 @@
     "category": "Trail maintenance (weekend trips, up to 10 volunteers)",
     "application_required": "register or contact first (registration per weekend; good fitness needed)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4374,6 +4866,8 @@
     "category": "Walking advocacy (not a working-bee group)",
     "application_required": "membership/form required (clubs, groups and individuals can be members)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4389,6 +4883,8 @@
     "category": "Trail building and maintenance (multi-day)",
     "application_required": "membership/form required (members only, for insurance purposes)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4404,6 +4900,8 @@
     "category": "Club conservation trips",
     "application_required": "membership/form required (through a member club)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4419,6 +4917,8 @@
     "category": "Club conservation trips",
     "application_required": "not found",
     "census_flags": "FoP listing is empty",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4434,6 +4934,8 @@
     "category": "Club conservation trips (tracks, weeds, maintenance)",
     "application_required": "register or contact first (contact the club or join a volunteer event)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4449,6 +4951,8 @@
     "category": "Club conservation trips",
     "application_required": "membership/form required (4WD owners within 100km of Mount Barker; visitors at leader discretion)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4464,6 +4968,8 @@
     "category": "Feral animal control (accredited volunteers)",
     "application_required": "membership/form required (SSAA membership plus theory, firearms and field accreditation)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4479,6 +4985,8 @@
     "category": "Feral animal control",
     "application_required": "not found",
     "census_flags": "FoP listing is empty",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4494,6 +5002,8 @@
     "category": "Wildlife / environment monitoring and reserve management",
     "application_required": "none (new people welcome at outings and meetings; register for survey projects; membership optional)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4509,6 +5019,8 @@
     "category": "Threatened orchid conservation (surveys, propagation, weed control)",
     "application_required": "membership/form required ($20 per year)",
     "census_flags": "C",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4524,6 +5036,8 @@
     "category": "Native grass conservation and education",
     "application_required": "not found (contact by phone, email or the website contact form)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4539,6 +5053,8 @@
     "category": "Threatened plant conservation",
     "application_required": "membership/form required ($10 a year)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4554,6 +5070,8 @@
     "category": "Wildlife / environment monitoring (fungi surveys)",
     "application_required": "register or contact first (register for each survey)",
     "census_flags": "C",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4569,6 +5087,8 @@
     "category": "Wildlife / environment monitoring (trapping small mammals, reptiles, frogs)",
     "application_required": "register or contact first (contact the group)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4584,6 +5104,8 @@
     "category": "Biodiversity survey expedition (multi-day)",
     "application_required": "not found",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4599,6 +5121,8 @@
     "category": "Cave and karst conservation",
     "application_required": "membership/form required (through a member club: CEGSA, FUSSI or Scouts SA Scout Caving Group)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4614,6 +5138,8 @@
     "category": "Marine natural history society",
     "application_required": "none (listing says everyone interested is welcome)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=3WE;BYMONTH=2,3,4,5,6,7,8,9,10,11",
@@ -4635,6 +5161,8 @@
     "category": "Marine education (snorkel guiding, event support)",
     "application_required": "membership/form required (online volunteer registration; training pathway for snorkel guides)",
     "census_flags": "C",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4650,6 +5178,8 @@
     "category": "Fish and marine habitat restoration (building razorfish reef mimics)",
     "application_required": "register or contact first",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rdates": [
@@ -4673,6 +5203,8 @@
     "category": "Saltmarsh restoration (litter reduction, weed removal, monitoring)",
     "application_required": "register or contact first (OzFish event registration)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4688,6 +5220,8 @@
     "category": "Group walks (bushwalking club for retirees / over-50s)",
     "application_required": "membership/form required (open to people retired, nearing retirement or over 50)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4703,6 +5237,8 @@
     "category": "Group walks and outdoor trips (bushwalking club)",
     "application_required": "membership/form required (club membership; contact the club)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4718,6 +5254,8 @@
     "category": "Guided walks (commercial walking company, not volunteering)",
     "application_required": "register or contact first (paid bookings through the company website)",
     "census_flags": "?",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "label": "Fleurieu Peninsula Weekender for Women",
@@ -4769,6 +5307,8 @@
     "category": "Youth cadet program (ages 8-18, not a working-bee group)",
     "application_required": "membership/form required (ages 8 to 18)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4784,6 +5324,8 @@
     "category": "Wildlife photography club (not a working-bee group)",
     "application_required": "register or contact first (contact by email)",
     "census_flags": "M",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4799,6 +5341,8 @@
     "category": "Wildlife / environment monitoring (osprey nests, platforms)",
     "application_required": "register or contact first (contact the coordinator to join)",
     "census_flags": "C",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4814,6 +5358,8 @@
     "category": "Native grassland restoration (direct seeding)",
     "application_required": "register or contact first (contact the organisation about volunteer roles)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4829,6 +5375,8 @@
     "category": "Wildlife / environment monitoring (butterflies) and education",
     "application_required": "membership/form required ($20 per year for excursions and newsletters)",
     "census_flags": "C",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4844,6 +5392,8 @@
     "category": "Wildlife rescue (koalas)",
     "application_required": "membership/form required (rescuers and carers hold specialist koala permits)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4859,6 +5409,8 @@
     "category": "Revegetation (koala and echidna habitat)",
     "application_required": "membership/form required (apply via SEEK Volunteer / Southern Volunteering)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4874,6 +5426,8 @@
     "category": "Wildlife rescue support",
     "application_required": "membership/form required (apply via SEEK Volunteer)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4889,6 +5443,8 @@
     "category": "Private bushland conservation (peer learning)",
     "application_required": "membership/form required (free membership via website or Facebook group)",
     "census_flags": null,
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4904,6 +5460,8 @@
     "category": "Office / administrative volunteering",
     "application_required": "register or contact first (contact listed)",
     "census_flags": "R",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4919,6 +5477,8 @@
     "category": "Revegetation (community planting days)",
     "application_required": "register or contact first (event registration)",
     "census_flags": "?",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4934,6 +5494,8 @@
     "category": "Wildlife / environment monitoring (shorebird counts)",
     "application_required": "register or contact first (count independently or join a coordinated count via the project officer)",
     "census_flags": "C",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4949,6 +5511,8 @@
     "category": "Bushcare (weed control: Monadenia, gorse, broom, blackberry)",
     "application_required": "register or contact first (contact the Unitarian Church SA)",
     "census_flags": "?",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4964,6 +5528,8 @@
     "category": "Nature trail care and field naturalist outings",
     "application_required": "register or contact first (contact the president or secretary)",
     "census_flags": "?",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4979,6 +5545,8 @@
     "category": "not found",
     "application_required": "not found",
     "census_flags": "? FoP listing has only a map pin; no other source found",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -4994,6 +5562,8 @@
     "category": "Wetland and waterway restoration",
     "application_required": "not found",
     "census_flags": "? no source found for this group",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -5009,6 +5579,8 @@
     "category": "Coastal and dune care",
     "application_required": "not found",
     "census_flags": "? group itself not found; location from beach listing only",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -5024,6 +5596,8 @@
     "category": "Wetland and waterway restoration (weeding, propagation, creek planting)",
     "application_required": "not found",
     "census_flags": "?",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -5039,6 +5613,8 @@
     "category": "Revegetation and bushfire recovery (landholder group)",
     "application_required": "membership/form required (group membership)",
     "census_flags": "?",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -5054,6 +5630,8 @@
     "category": "Bushcare and dune restoration (weeding, planting, watering, citizen science)",
     "application_required": "register or contact first",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "Weekly, alternating Wednesday/Thursday; no anchor date."
   },
@@ -5069,6 +5647,8 @@
     "category": "Bushcare (riverbank revegetation)",
     "application_required": "register or contact first (contact email listed)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -5084,6 +5664,8 @@
     "category": "Bushcare (planting, weeding, mulching, watering)",
     "application_required": "register or contact first (contact email listed)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=FR",
@@ -5105,6 +5687,8 @@
     "category": "Bushcare (planting, weeding, mulching, watering)",
     "application_required": "register or contact first (contact email listed)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1SA,3SA",
@@ -5126,6 +5710,8 @@
     "category": "Bushcare (bush uses track)",
     "application_required": "register or contact first (contact email listed)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=-1SU;BYMONTH=5,6,7,8,9,10,11",
@@ -5147,6 +5733,8 @@
     "category": "Repairing household items (repair cafe)",
     "application_required": "register or contact first (to volunteer as a repairer, contact the cafe)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1SA",
@@ -5168,6 +5756,8 @@
     "category": "Repairing household items (repair cafe)",
     "application_required": "register or contact first (to volunteer as a repairer, contact the cafe)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "Every second month needs an anchor month."
   },
@@ -5183,6 +5773,8 @@
     "category": "Repairing household items (repair cafe)",
     "application_required": "register or contact first (to volunteer as a repairer, contact the cafe)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -5198,6 +5790,8 @@
     "category": "Repairing household items (repair cafe)",
     "application_required": "register or contact first (to volunteer as a repairer, contact the cafe)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=3SA",
@@ -5219,6 +5813,8 @@
     "category": "Repairing household items (repair cafe)",
     "application_required": "register or contact first (to volunteer as a repairer, contact the cafe)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=2SU",
@@ -5240,6 +5836,8 @@
     "category": "Repairing household items (repair cafe)",
     "application_required": "register or contact first (to volunteer as a repairer, contact the cafe)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=2SA",
@@ -5261,6 +5859,8 @@
     "category": "Repairing household items (repair cafe)",
     "application_required": "register or contact first (to volunteer as a repairer, contact the cafe)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=2SU",
@@ -5282,6 +5882,8 @@
     "category": "Community gardening",
     "application_required": "none (no membership required; contact by email)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -5297,6 +5899,8 @@
     "category": "Community gardening",
     "application_required": "membership/form required",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -5312,6 +5916,8 @@
     "category": "Community gardening (verge garden)",
     "application_required": "none (drop-in)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -5327,6 +5933,8 @@
     "category": "Bushcare (weed control, flora and fauna observation)",
     "application_required": "not found (contact by email)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -5342,6 +5950,8 @@
     "category": "Bushcare (weed control)",
     "application_required": "not found (contact by email)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -5357,6 +5967,8 @@
     "category": "Bushcare (local biodiversity)",
     "application_required": "not found",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": null
   },
@@ -5372,6 +5984,8 @@
     "category": "Bushcare (National Trust reserve working bee)",
     "application_required": "not found (PDF lists times and meeting points only; reserves closed on total fire ban days)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [],
     "schedule_notes": "'Every 2nd Wednesday' could mean fortnightly or the 2nd Wednesday of the month."
   },
@@ -5387,6 +6001,8 @@
     "category": "Bushcare (National Trust reserve working bee)",
     "application_required": "not found (PDF lists times and meeting points only; reserves closed on total fire ban days)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=-1FR",
@@ -5408,6 +6024,8 @@
     "category": "Bushcare (National Trust reserve working bee)",
     "application_required": "not found (PDF lists times and meeting points only; reserves closed on total fire ban days)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=MO",
@@ -5429,6 +6047,8 @@
     "category": "Bushcare (National Trust reserve working bee)",
     "application_required": "not found (PDF lists times and meeting points only; reserves closed on total fire ban days)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=WEEKLY;BYDAY=TU",
@@ -5450,6 +6070,8 @@
     "category": "Bushcare (Park Lands working bees and education)",
     "application_required": "membership/form required (council volunteer application)",
     "census_flags": "new (not in census)",
+    "last_checked_at": "2026-11-19",
+    "last_checked_by": "bot",
     "schedules": [
       {
         "rrule": "FREQ=MONTHLY;BYDAY=1SA",

@@ -17,6 +17,8 @@ const series = {
   category: 'Bushcare',
   application_required: 'not found',
   census_flags: null,
+  last_checked_at: '2026-11-19',
+  last_checked_by: 'bot',
   schedules: [weekly],
   schedule_notes: null,
 }
@@ -69,6 +71,11 @@ describe('seriesSchema', () => {
     expect(seriesSchema.parse(series)).toEqual(series)
   })
 
+  it('accepts a human check', () => {
+    const checked = { ...series, last_checked_by: 'human' }
+    expect(seriesSchema.safeParse(checked).success).toBe(true)
+  })
+
   it('accepts a series with no schedules or source URL', () => {
     const backlog = { ...series, schedules: [], source_url: 'not found' }
     expect(seriesSchema.safeParse(backlog).success).toBe(true)
@@ -80,6 +87,14 @@ describe('seriesSchema', () => {
     ['a non-http source_url', { source_url: 'mailto:a@example.org' }],
     ['a missing field', { census_flags: undefined }],
     ['an unknown key', { regions: [] }],
+    [
+      'a last_checked_at that is not a month',
+      { last_checked_at: '2026-13-40' },
+    ],
+    ['a last_checked_at that is not ISO', { last_checked_at: '19 Nov' }],
+    ['a missing last_checked_at', { last_checked_at: undefined }],
+    ['an unknown last_checked_by', { last_checked_by: 'robot' }],
+    ['a missing last_checked_by', { last_checked_by: undefined }],
   ])('rejects %s', (_, change) => {
     expect(seriesSchema.safeParse({ ...series, ...change }).success).toBe(false)
   })

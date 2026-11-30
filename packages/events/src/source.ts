@@ -22,6 +22,8 @@ const rrule = z.string().regex(rrulePattern, {
     'Expected a weekly or monthly BYDAY rule with optional BYMONTH, such as FREQ=MONTHLY;BYDAY=-1SU',
 })
 
+export const lastCheckedBySchema = z.enum(['bot', 'human'])
+
 const scheduleFields = {
   start_time: time.nullable(),
   end_time: time.nullable(),
@@ -60,6 +62,9 @@ export const seriesSchema = z.strictObject({
   category: text,
   application_required: text,
   census_flags: text.nullable(),
+  // When the series was last checked against its source, and by whom.
+  last_checked_at: z.iso.date(),
+  last_checked_by: lastCheckedBySchema,
   // Empty when there are no published or inferable dates.
   schedules: z.array(scheduleSchema),
   schedule_notes: text.nullable(),
