@@ -24,6 +24,15 @@ const rrule = z.string().regex(rrulePattern, {
 
 export const lastCheckedBySchema = z.enum(['bot', 'human'])
 
+// Whether people must sign up before turning up.
+export const registrationSchema = z.enum([
+  'none',
+  'required',
+  'membership',
+  'unknown',
+])
+export type Registration = z.infer<typeof registrationSchema>
+
 const scheduleFields = {
   start_time: time.nullable(),
   end_time: time.nullable(),
@@ -62,7 +71,9 @@ export const seriesSchema = z.strictObject({
   link_ok: z.boolean(),
   type: text,
   category: text,
-  application_required: text,
+  registration: registrationSchema,
+  // The original free text the registration value was derived from.
+  registration_note: text,
   census_flags: text.nullable(),
   // When the series was last checked against its source, and by whom.
   last_checked_at: z.iso.date(),

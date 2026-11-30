@@ -16,7 +16,8 @@ const series = {
   link_ok: true,
   type: 'volunteering',
   category: 'Bushcare',
-  application_required: 'not found',
+  registration: 'unknown',
+  registration_note: 'not found',
   census_flags: null,
   last_checked_at: '2026-11-19',
   last_checked_by: 'bot',
@@ -104,6 +105,9 @@ describe('seriesSchema', () => {
     ['a missing last_checked_at', { last_checked_at: undefined }],
     ['an unknown last_checked_by', { last_checked_by: 'robot' }],
     ['a missing last_checked_by', { last_checked_by: undefined }],
+    ['an invalid registration', { registration: 'maybe' }],
+    ['a missing registration', { registration: undefined }],
+    ['the old application_required key', { application_required: 'none' }],
   ])('rejects %s', (_, change) => {
     expect(seriesSchema.safeParse({ ...series, ...change }).success).toBe(false)
   })
