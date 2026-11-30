@@ -5,6 +5,10 @@
 - For every architectural or technical design decision, prompt the user for a quick description of the decision to add to [docs/decisions.md](docs/decisions.md).
 - Add only the user's explicit words to the log. Don't write entries on the user's behalf.
 
+## Plans
+
+- If you're working to a plan in a document (for example [docs/PLAN.md](docs/PLAN.md)), mark each piece of work with a ✅ in the same commit that completes it.
+
 ## Reusability
 
 - The code should stay reusable for other sites with other types of events (see [README](README.md#keeping-the-code-reusable)).
