@@ -1,0 +1,103 @@
+import { describe, expect, it } from 'vitest'
+import * as z from 'zod'
+import { scheduleSchema, seriesSchema, sourceFileSchema } from './index.ts'
+
+const times = { start_time: '10:00', end_time: '14:00' }
+const weekly = { rrule: 'FREQ=WEEKLY;BYDAY=TU', ...times }
+
+const series = {
+  id: 'E001',
+  event_name: 'Example working bee',
+  organisation: 'Friends of Example Park',
+  dates_or_rule: 'Every Tuesday',
+  location: 'Example Park',
+  region: 'Adelaide metro',
+  source_url: 'https://example.org/',
+  type: 'volunteering',
+  category: 'Bushcare',
+  application_required: 'not found',
+  census_flags: null,
+  schedules: [weekly],
+  schedule_notes: null,
+}
+
+describe('scheduleSchema', () => {
+  it.each([
+    ['a weekly rrule', weekly],
+    [
+      'several monthly days, excluding months',
+      { rrule: 'FREQ=MONTHLY;BYDAY=1TH,-1SU;BYMONTH=2,12', ...times },
+    ],
+    ['rdates', { rdates: ['2026-12-19', '2027-01-16'], ...times }],
+    ['a label', { ...weekly, label: 'Open day' }],
+    ['duration_days', { ...weekly, duration_days: 2 }],
+    ['null times', { ...weekly, start_time: null, end_time: null }],
+  ])('accepts %s', (_, schedule) => {
+    expect(scheduleSchema.parse(schedule)).toEqual(schedule)
+  })
+
+  it.each([
+    ['neither rrule nor rdates', times],
+    ['both rrule and rdates', { ...weekly, rdates: ['2026-12-19'] }],
+    ['empty rdates', { rdates: [], ...times }],
+    ['a date that does not exist', { rdates: ['2026-02-30'], ...times }],
+    ['a missing time', { rrule: weekly.rrule, start_time: '10:00' }],
+    ['a time that is not HH:MM', { ...weekly, start_time: '9:00' }],
+    ['a one day duration', { ...weekly, duration_days: 1 }],
+    ['an unknown key', { ...weekly, lable: 'Tour' }],
+  ])('rejects %s', (_, schedule) => {
+    expect(scheduleSchema.safeParse(schedule).success).toBe(false)
+  })
+
+  it.each([
+    'FREQ=DAILY',
+    'FREQ=WEEKLY',
+    'FREQ=WEEKLY;BYDAY=2SA',
+    'FREQ=MONTHLY;BYDAY=SA',
+    'FREQ=MONTHLY;BYDAY=6SA',
+    'FREQ=WEEKLY;BYDAY=TU;INTERVAL=2',
+    'FREQ=WEEKLY;BYDAY=TU;COUNT=3',
+    'FREQ=WEEKLY;BYDAY=TU;BYMONTH=13',
+    'DTSTART:20261121\nRRULE:FREQ=WEEKLY;BYDAY=TU',
+  ])('rejects the rrule %j', (rrule) => {
+    expect(scheduleSchema.safeParse({ ...weekly, rrule }).success).toBe(false)
+  })
+})
+
+describe('seriesSchema', () => {
+  it('accepts a series', () => {
+    expect(seriesSchema.parse(series)).toEqual(series)
+  })
+
+  it('accepts a series with no schedules or source URL', () => {
+    const backlog = { ...series, schedules: [], source_url: 'not found' }
+    expect(seriesSchema.safeParse(backlog).success).toBe(true)
+  })
+
+  it.each([
+    ['an empty string', { organisation: '' }],
+    ['a source_url that is not a URL', { source_url: 'see website' }],
+    ['a non-http source_url', { source_url: 'mailto:a@example.org' }],
+    ['a missing field', { census_flags: undefined }],
+    ['an unknown key', { regions: [] }],
+  ])('rejects %s', (_, change) => {
+    expect(seriesSchema.safeParse({ ...series, ...change }).success).toBe(false)
+  })
+})
+
+describe('sourceFileSchema', () => {
+  it('rejects duplicate series ids', () => {
+    const result = sourceFileSchema.safeParse([series, series])
+    expect(result.error?.issues).toMatchObject([
+      { message: 'Duplicate series id "E001"', path: [1, 'id'] },
+    ])
+  })
+
+  it('says where a bad value is', () => {
+    const bad = { ...series, schedules: [{ ...weekly, start_time: '9am' }] }
+    const result = sourceFileSchema.safeParse([bad])
+    expect(z.prettifyError(result.error!)).toContain(
+      '[0].schedules[0].start_time',
+    )
+  })
+})
