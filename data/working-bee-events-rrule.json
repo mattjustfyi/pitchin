@@ -4263,7 +4263,7 @@
     "location": "Whyalla Conservation Park, Whyalla",
     "region": "Eyre Peninsula",
     "source_url": "https://friendsofparkssa.org.au/members/members-directory/friends-of-whyalla-conservation-park/",
-    "link_ok": false,
+    "link_ok": true,
     "type": "volunteering",
     "category": "Park care (pest plant and animal control)",
     "registration": "required",
