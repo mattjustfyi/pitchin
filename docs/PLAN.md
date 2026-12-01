@@ -118,11 +118,11 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
 - ✅ Vitest tests cover each rule shape: last weekday of month, `BYMONTH` exclusions, multiple schedules, rdates outside the window, duration_days and null times.
 - ✅ **Done when:** tests pass and a generated file is committed and validated in CI against its output schema.
 
-**9. Plain-text page (walking skeleton)**
+**9. ✅ Plain-text page (walking skeleton)**
 
-- `apps/web` fetches `/events.json` and renders a plain list: date, time, name, organisation, region and a source link. No styling and no filters.
-- Getting `events.json` into the site: a small prebuild script copies `data/generated/events.json` into `apps/web/public/`. The copy is gitignored.
-- **Done when:** `pnpm --filter web dev` shows the list, and `pnpm build` produces `apps/web/dist` with `events.json` in it.
+- ✅ `apps/web` fetches `/events.json` and renders a plain list: date, time, name, organisation, region and a source link. No styling and no filters.
+- ✅ Getting `events.json` into the site: a small prebuild script copies `data/generated/events.json` into `apps/web/public/`. The copy is gitignored.
+- ✅ **Done when:** `pnpm --filter web dev` shows the list, and `pnpm build` produces `apps/web/dist` with `events.json` in it.
 
 ### Phase 2 — AWS, by hand (learn it)
 

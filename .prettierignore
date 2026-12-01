@@ -2,3 +2,4 @@ pnpm-lock.yaml
 data/
 **/dist/
 .claude/skills/
+apps/web/public/events.json
