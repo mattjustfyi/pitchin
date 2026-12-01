@@ -17,7 +17,12 @@ export default defineConfig([
 
   // Node: config files and the events package
   {
-    files: ['*.{js,ts}', 'apps/web/vite.config.ts', 'packages/**/*.ts'],
+    files: [
+      '*.{js,ts}',
+      'apps/web/vite.config.ts',
+      'apps/web/scripts/**/*.ts',
+      'packages/**/*.ts',
+    ],
     languageOptions: { globals: globals.node },
   },
 

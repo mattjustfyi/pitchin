@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Copied from data/generated/ by scripts/copy-events.ts
+public/events.json
