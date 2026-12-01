@@ -48,15 +48,24 @@ pnpm --filter web dev
 
 Run from the repo root:
 
-| Script               | What it does                                            |
-| -------------------- | ------------------------------------------------------- |
-| `pnpm lint`          | ESLint, then a Prettier format check                    |
-| `pnpm format`        | Format everything with Prettier                         |
-| `pnpm typecheck`     | Type-check every package                                |
-| `pnpm test`          | Run every package's tests (Vitest)                      |
-| `pnpm build`         | Build the web app into `apps/web/dist`                  |
-| `pnpm validate:data` | Check the source data against its schema                |
-| `pnpm generate`      | Expand the source data into `events.json` (from step 8) |
+| Script               | What it does                                          |
+| -------------------- | ----------------------------------------------------- |
+| `pnpm lint`          | ESLint, then a Prettier format check                  |
+| `pnpm format`        | Format everything with Prettier                       |
+| `pnpm typecheck`     | Type-check every package                              |
+| `pnpm test`          | Run every package's tests (Vitest)                    |
+| `pnpm build`         | Build the web app into `apps/web/dist`                |
+| `pnpm validate:data` | Check the source data against its schema              |
+| `pnpm generate`      | Expand the source data into `events.json` (see below) |
+| `pnpm check:events`  | Check `events.json` is valid and up to date           |
+
+To regenerate `data/generated/events.json`, give the first day, the number of days, and the series types to include:
+
+```bash
+pnpm generate --from 2026-11-21 --days 90 --type volunteering
+```
+
+CI runs `pnpm check:events`, which fails if the source data changed without regenerating.
 
 ### Layout
 

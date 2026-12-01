@@ -27,3 +27,15 @@ Claude can't do formal PR reviews only add a comment on the PR, so gating on a r
 ## 2026-11-30: Schedule IDs in occurrence IDs
 
 Add and use a schedule ID as part of the occurrence ID. This is the most robust as compared to an index or date and essentially costs nothing to use. (For example, `E018-s2-2027-01-17` is series `E018`, schedule `s2`, on 17 January 2027.)
+
+## 2026-12-01: Require --type when generating events
+
+Require explicitly specifying what type of events to load. This is a step towards keeping the generator generic for future use cases
+
+## 2026-12-01: Include multi-day events that started before the window
+
+Include generated multi-day events that were started before the first day of the generated interval as users might be confused if the entire event disappears from one day to the next (i.e. when we regenerate overnight). A future feature would be to notify the users when they click into one of these occurences that it begun on an earlier date and they might need to check with organisers if they can drop in .
+
+## 2026-12-01: Public fields only in events.json
+
+Omit unneeded properties from events.json simply to keep the filesize down. If we want to use them at some point we can derive a property more useful or just include them. There's no secrecy, but there's less confusion in less data
