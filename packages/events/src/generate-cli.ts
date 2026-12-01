@@ -1,21 +1,31 @@
 // `pnpm generate`: expands the source series into the occurrences of a date
 // window and writes the events file the site loads.
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { parseArgs } from 'node:util'
 import { generate } from './generate.ts'
-import { defaultOut, defaultSource, repoRoot } from './paths.ts'
+import {
+  defaultOut,
+  defaultSource,
+  nextTestOut,
+  repoRoot,
+  testOutDir,
+} from './paths.ts'
 import { sourceFileSchema } from './source.ts'
 import { validateJson } from './validate.ts'
 
 const usage = `Usage: pnpm generate --from YYYY-MM-DD --days N --type TYPE [--type TYPE ...]
                      [--source ${defaultSource}] [--out ${defaultOut}]
+       pnpm generate:test --from YYYY-MM-DD --days N --type TYPE [--type TYPE ...]
+                          [--source ${defaultSource}]
 
   --from    first day of the window
   --days    number of days in the window, including --from
   --type    series type to include, such as volunteering. Repeat for more.
   --source  source file of event series, relative to the repo root
-  --out     where to write the events file, relative to the repo root`
+  --out     where to write the events file, relative to the repo root
+  --test    trial run: write to the next free events-test file in
+            ${testOutDir}/ instead (set by pnpm generate:test, no --out)`
 
 function main(args: string[]): number {
   let values
@@ -27,7 +37,8 @@ function main(args: string[]): number {
         days: { type: 'string' },
         type: { type: 'string', multiple: true },
         source: { type: 'string', default: defaultSource },
-        out: { type: 'string', default: defaultOut },
+        out: { type: 'string' },
+        test: { type: 'boolean' },
       },
       strict: true,
       allowPositionals: false,
@@ -49,8 +60,18 @@ function main(args: string[]): number {
     return 1
   }
 
+  if (values.test && values.out !== undefined) {
+    console.error('--out is not allowed with --test')
+    console.error(usage)
+    return 1
+  }
+
   const source = resolve(repoRoot, values.source)
-  const out = resolve(repoRoot, values.out)
+  // Trial runs go to a fresh file so the committed events.json is untouched.
+  const outPath = values.test
+    ? nextTestOut(testOutDir, (path) => existsSync(resolve(repoRoot, path)))
+    : (values.out ?? defaultOut)
+  const out = resolve(repoRoot, outPath)
 
   let text: string
   try {
@@ -83,7 +104,7 @@ function main(args: string[]): number {
 
   const { window, occurrences, series } = events
   console.log(
-    `${values.out}: ${window.from} to ${window.to}, ` +
+    `${outPath}: ${window.from} to ${window.to}, ` +
       `${occurrences.length} occurrences from ${Object.keys(series).length} series`,
   )
   return 0

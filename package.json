@@ -13,6 +13,7 @@
     "test": "pnpm -r test",
     "build": "pnpm -r build",
     "generate": "pnpm --filter @pitchin/events generate",
+    "generate:test": "pnpm --filter @pitchin/events generate:test",
     "validate:data": "node packages/events/src/validate-data.ts data/working-bee-events-rrule.json",
     "check:events": "node packages/events/src/check-events.ts"
   },

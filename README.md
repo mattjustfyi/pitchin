@@ -57,6 +57,7 @@ Run from the repo root:
 | `pnpm build`         | Build the web app into `apps/web/dist`                |
 | `pnpm validate:data` | Check the source data against its schema              |
 | `pnpm generate`      | Expand the source data into `events.json` (see below) |
+| `pnpm generate:test` | Trial run of `generate` into `data/generated-test/`   |
 | `pnpm check:events`  | Check `events.json` is valid and up to date           |
 
 To regenerate `data/generated/events.json`, give the first day, the number of days, and the series types to include:
@@ -64,6 +65,8 @@ To regenerate `data/generated/events.json`, give the first day, the number of da
 ```bash
 pnpm generate --from 2026-11-21 --days 90 --type volunteering
 ```
+
+To try different arguments without touching that file, use `pnpm generate:test` (same arguments, but no `--out`). It writes to the next free `data/generated-test/events-test.json`, then `events-test-2.json` and so on, and that folder is git-ignored.
 
 CI runs `pnpm check:events`, which fails if the source data changed without regenerating.
 
