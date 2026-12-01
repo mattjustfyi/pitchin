@@ -1,5 +1,5 @@
 // Default file locations, shared by the scripts.
-import { resolve } from 'node:path'
+import { isAbsolute, relative, resolve } from 'node:path'
 
 // pnpm runs package scripts from the package's folder, so paths are resolved
 // from the repo root instead of the working directory.
@@ -18,4 +18,15 @@ export function nextTestOut(
     const path = `${dir}/${n === 1 ? 'events-test' : `events-test-${n}`}.json`
     if (!exists(path)) return path
   }
+}
+
+// With --test, --out is relative to the test folder. Returns the repo-relative
+// path, or null if it would land outside that folder, so a trial run can never
+// overwrite the committed events file.
+export function resolveTestOut(out: string): string | null {
+  const dir = resolve(repoRoot, testOutDir)
+  const full = resolve(dir, out)
+  const rel = relative(dir, full)
+  if (rel === '' || rel.startsWith('..') || isAbsolute(rel)) return null
+  return relative(repoRoot, full)
 }

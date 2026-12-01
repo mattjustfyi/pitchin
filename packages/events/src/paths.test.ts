@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { nextTestOut } from './paths.ts'
+import { resolve } from 'node:path'
+import { nextTestOut, repoRoot, resolveTestOut, testOutDir } from './paths.ts'
 
 const existing = (...paths: string[]) => {
   const set = new Set(paths)
@@ -27,5 +28,33 @@ describe('nextTestOut', () => {
     expect(
       nextTestOut('d', existing('d/events-test.json', 'd/events-test-3.json')),
     ).toBe('d/events-test-2.json')
+  })
+})
+
+describe('resolveTestOut', () => {
+  it('resolves relative to the test folder', () => {
+    expect(resolveTestOut('my-run.json')).toBe(`${testOutDir}/my-run.json`)
+  })
+
+  it('allows subfolders', () => {
+    expect(resolveTestOut('a/b.json')).toBe(`${testOutDir}/a/b.json`)
+  })
+
+  it('rejects paths that climb out of the test folder', () => {
+    expect(resolveTestOut('../generated/events.json')).toBeNull()
+    expect(resolveTestOut('a/../../x.json')).toBeNull()
+    expect(resolveTestOut('..')).toBeNull()
+  })
+
+  it('rejects absolute paths elsewhere', () => {
+    expect(
+      resolveTestOut(resolve(repoRoot, 'data/generated/events.json')),
+    ).toBeNull()
+    expect(resolveTestOut('/tmp/x.json')).toBeNull()
+  })
+
+  it('accepts an absolute path inside the test folder', () => {
+    const inside = resolve(repoRoot, testOutDir, 'x.json')
+    expect(resolveTestOut(inside)).toBe(`${testOutDir}/x.json`)
   })
 })

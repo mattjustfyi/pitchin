@@ -9,6 +9,7 @@ import {
   defaultSource,
   nextTestOut,
   repoRoot,
+  resolveTestOut,
   testOutDir,
 } from './paths.ts'
 import { sourceFileSchema } from './source.ts'
@@ -17,15 +18,16 @@ import { validateJson } from './validate.ts'
 const usage = `Usage: pnpm generate --from YYYY-MM-DD --days N --type TYPE [--type TYPE ...]
                      [--source ${defaultSource}] [--out ${defaultOut}]
        pnpm generate:test --from YYYY-MM-DD --days N --type TYPE [--type TYPE ...]
-                          [--source ${defaultSource}]
+                          [--source ${defaultSource}] [--out events-test.json]
 
   --from    first day of the window
   --days    number of days in the window, including --from
   --type    series type to include, such as volunteering. Repeat for more.
   --source  source file of event series, relative to the repo root
   --out     where to write the events file, relative to the repo root
-  --test    trial run: write to the next free events-test file in
-            ${testOutDir}/ instead (set by pnpm generate:test, no --out)`
+            (relative to ${testOutDir}/ with --test)
+  --test    trial run: write under ${testOutDir}/ instead. Without --out,
+            uses the next free events-test file there (set by pnpm generate:test)`
 
 function main(args: string[]): number {
   let values
@@ -60,17 +62,25 @@ function main(args: string[]): number {
     return 1
   }
 
-  if (values.test && values.out !== undefined) {
-    console.error('--out is not allowed with --test')
-    console.error(usage)
-    return 1
-  }
-
   const source = resolve(repoRoot, values.source)
-  // Trial runs go to a fresh file so the committed events.json is untouched.
-  const outPath = values.test
-    ? nextTestOut(testOutDir, (path) => existsSync(resolve(repoRoot, path)))
-    : (values.out ?? defaultOut)
+  // Trial runs stay inside the test folder so the committed events.json is
+  // untouched. Without --out they get a fresh file; a named one may be reused.
+  let outPath: string
+  if (!values.test) {
+    outPath = values.out ?? defaultOut
+  } else if (values.out === undefined) {
+    outPath = nextTestOut(testOutDir, (path) =>
+      existsSync(resolve(repoRoot, path)),
+    )
+  } else {
+    const testPath = resolveTestOut(values.out)
+    if (testPath === null) {
+      console.error(`--out must stay inside ${testOutDir}/ with --test`)
+      console.error(usage)
+      return 1
+    }
+    outPath = testPath
+  }
   const out = resolve(repoRoot, outPath)
 
   let text: string

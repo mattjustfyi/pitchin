@@ -66,7 +66,7 @@ To regenerate `data/generated/events.json`, give the first day, the number of da
 pnpm generate --from 2026-11-21 --days 90 --type volunteering
 ```
 
-To try different arguments without touching that file, use `pnpm generate:test` (same arguments, but no `--out`). It writes to the next free `data/generated-test/events-test.json`, then `events-test-2.json` and so on, and that folder is git-ignored.
+To try different arguments without touching that file, use `pnpm generate:test` (same arguments). It writes under `data/generated-test/`, which is git-ignored. `--out` is relative to that folder (for example `--out my-run.json`) and can't point outside it. Without `--out` it uses the next free `events-test.json`, then `events-test-2.json` and so on.
 
 CI runs `pnpm check:events`, which fails if the source data changed without regenerating.
 
