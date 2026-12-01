@@ -80,5 +80,9 @@ jobs:
       - name: Validate data
         run: pnpm validate:data
 
+      # Fails if the source changed but events.json wasn't regenerated
+      - name: Check generated events
+        run: pnpm check:events
+
       - name: Build
         run: pnpm build

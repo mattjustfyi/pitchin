@@ -103,20 +103,20 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
   - ✅ give each schedule its own stable `schedule_id`, then use `seriesId + scheduleId + date`
 - Choose one. The IDs only need to stay stable from the point where something external refers to them (feedback, cancellations, links). Until then, a reasonable default is enough.
 
-**8. Generator**
+**8. ✅ Generator**
 
-- `pnpm generate --from 2026-11-21 --days 90` reads the source file, validates it, expands occurrences, and writes `data/generated/events.json`.
-- Expansion rules:
+- ✅ `pnpm generate --from 2026-11-21 --days 90` reads the source file, validates it, expands occurrences, and writes `data/generated/events.json`.
+- ✅ Expansion rules:
   - `rrule`: expand within the window, anchored at the window start.
   - `rdates`: include the dates that fall in the window.
   - `duration_days`: show it as one occurrence spanning several days. Don't create one occurrence per day.
   - `null` times: keep them null, and the UI says "Time not listed".
   - `label`: pass it through. For example, "Open day" can display next to the event name.
-- Each occurrence gets `date_basis: "explicit" | "recurrence"` (rdates are explicit, rrules are recurrence).
-- Output shape: a top-level `{ generated_at, window: {from, to}, series: {...}, occurrences: [...] }`. Occurrences stay small (id, series_id, date, start, end, date_basis, label) and point to series details instead of repeating them in every row.
-- Times are local South Australian wall-clock strings. Timezone handling is deferred, because everything is in SA.
-- Vitest tests cover each rule shape: last weekday of month, `BYMONTH` exclusions, multiple schedules, rdates outside the window, duration_days and null times.
-- **Done when:** tests pass and a generated file is committed and validated in CI against its output schema.
+- ✅ Each occurrence gets `date_basis: "explicit" | "recurrence"` (rdates are explicit, rrules are recurrence).
+- ✅ Output shape: a top-level `{ generated_at, window: {from, to}, series: {...}, occurrences: [...] }`. Occurrences stay small (id, series_id, date, start, end, date_basis, label) and point to series details instead of repeating them in every row.
+- ✅ Times are local South Australian wall-clock strings. Timezone handling is deferred, because everything is in SA.
+- ✅ Vitest tests cover each rule shape: last weekday of month, `BYMONTH` exclusions, multiple schedules, rdates outside the window, duration_days and null times.
+- ✅ **Done when:** tests pass and a generated file is committed and validated in CI against its output schema.
 
 **9. Plain-text page (walking skeleton)**
 

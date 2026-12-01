@@ -48,15 +48,37 @@ pnpm --filter web dev
 
 Run from the repo root:
 
-| Script               | What it does                                            |
-| -------------------- | ------------------------------------------------------- |
-| `pnpm lint`          | ESLint, then a Prettier format check                    |
-| `pnpm format`        | Format everything with Prettier                         |
-| `pnpm typecheck`     | Type-check every package                                |
-| `pnpm test`          | Run every package's tests (Vitest)                      |
-| `pnpm build`         | Build the web app into `apps/web/dist`                  |
-| `pnpm validate:data` | Check the source data against its schema                |
-| `pnpm generate`      | Expand the source data into `events.json` (from step 8) |
+| Script                            | What it does                                               |
+| --------------------------------- | ---------------------------------------------------------- |
+| `pnpm lint`                       | ESLint, then a Prettier format check                       |
+| `pnpm format`                     | Format everything with Prettier                            |
+| `pnpm typecheck`                  | Type-check every package                                   |
+| `pnpm test`                       | Run every package's tests (Vitest)                         |
+| `pnpm build`                      | Build the web app into `apps/web/dist`                     |
+| `pnpm validate:data`              | Check the source data against its schema                   |
+| `pnpm generate`                   | Expand the source data into `events.json` (see below)      |
+| `pnpm generate:test`              | Trial run of `generate` into `data/generated-test/`        |
+| `pnpm generate:volunteering`      | Regenerate `events.json`: 90 days from today, volunteering |
+| `pnpm generate:volunteering:test` | Trial run of `generate:volunteering`                       |
+| `pnpm check:events`               | Check `events.json` is valid and up to date                |
+
+To regenerate `data/generated/events.json`, run:
+
+```bash
+pnpm generate:volunteering
+```
+
+That is 90 days from today (the local date), volunteering series only. Extra arguments override it, so `pnpm generate:volunteering --days 30` gives a 30-day window. An extra `--type` adds to volunteering rather than replacing it.
+
+Or give the arguments yourself: the first day (`YYYY-MM-DD`, or `today`), the number of days, and the series types to include:
+
+```bash
+pnpm generate --from 2026-11-21 --days 90 --type volunteering
+```
+
+To try different arguments without touching that file, use `pnpm generate:test` (same arguments) or `pnpm generate:volunteering:test`. It writes under `data/generated-test/`, which is git-ignored. `--out` is relative to that folder (for example `--out my-run.json`) and can't point outside it. Without `--out` it uses the next free `events-test.json`, then `events-test-2.json` and so on.
+
+CI runs `pnpm check:events`, which fails if the source data changed without regenerating.
 
 ### Layout
 
