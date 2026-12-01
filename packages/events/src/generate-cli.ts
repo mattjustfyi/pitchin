@@ -3,6 +3,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { parseArgs } from 'node:util'
+import { resolveFrom } from './from-date.ts'
 import { generate } from './generate.ts'
 import {
   defaultOut,
@@ -20,7 +21,7 @@ const usage = `Usage: pnpm generate --from YYYY-MM-DD --days N --type TYPE [--ty
        pnpm generate:test --from YYYY-MM-DD --days N --type TYPE [--type TYPE ...]
                           [--source ${defaultSource}] [--out events-test.json]
 
-  --from    first day of the window
+  --from    first day of the window, or "today" for the current local date
   --days    number of days in the window, including --from
   --type    series type to include, such as volunteering. Repeat for more.
   --source  source file of event series, relative to the repo root
@@ -103,7 +104,11 @@ function main(args: string[]): number {
 
   let events
   try {
-    events = generate(result.data, { from, days: Number(days), types })
+    events = generate(result.data, {
+      from: resolveFrom(from),
+      days: Number(days),
+      types,
+    })
   } catch (error) {
     console.error(error instanceof Error ? error.message : error)
     return 1
