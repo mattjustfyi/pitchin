@@ -139,13 +139,15 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
 - ✅ In `pitchin-prod`, create an AWS Budget (for example $5/month) with email alerts at 50%, 80% and 100% of forecast. Optionally add an org-wide budget in the management account.
   - Done as `pitchin-prod-monthly` ($5), with an extra alert at 100% of actual spend, because forecasts need some spending history first. The org-wide `org-total-monthly` ($10) in the management account alerts at 100% forecast and 100% actual.
 
-**12. S3 bucket and manual upload**
+**12. ✅ S3 bucket and manual upload**
 
-- Create a bucket in `ap-southeast-2` with _Block all public access_ on, versioning on, and SSE-S3 encryption.
-- Upload `apps/web/dist` with `aws s3 sync`. **Learning step, cache headers:** upload in two passes:
-  - hashed `assets/*` with `Cache-Control: public, max-age=31536000, immutable`
-  - `index.html` and `events.json` with `Cache-Control: no-cache`
-- Inspect the uploaded objects to see the metadata on each.
+- ✅ Create a bucket in `ap-southeast-2` with _Block all public access_ on, versioning on, and SSE-S3 encryption.
+  - Done as `pitchin-prod-site` in `pitchin-prod`.
+- ✅ Upload `apps/web/dist` with `aws s3 sync`. **Learning step, cache headers:** upload in two passes:
+  - ✅ hashed `assets/*` with `Cache-Control: public, max-age=31536000, immutable`
+  - ✅ `index.html` and `events.json` with `Cache-Control: no-cache`
+  - The second pass uploads everything except `assets/*` (`--exclude "assets/*"`), so `favicon.svg` and any future unhashed files also get `no-cache`.
+- ✅ Inspect the uploaded objects to see the metadata on each.
 
 **13. CloudFront**
 
