@@ -134,9 +134,10 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
 - ✅ Check that MFA is on for your root user, and turn it on for the Identity Center user.
 - ✅ Locally, run `aws configure sso` to create a `pitchin-prod` profile, then `aws sso login --profile pitchin-prod`. Never use long-lived access keys.
 
-**11. Billing alert**
+**11. ✅ Billing alert**
 
-- In `pitchin-prod`, create an AWS Budget (for example $5/month) with email alerts at 50%, 80% and 100% of forecast. Optionally add an org-wide budget in the management account.
+- ✅ In `pitchin-prod`, create an AWS Budget (for example $5/month) with email alerts at 50%, 80% and 100% of forecast. Optionally add an org-wide budget in the management account.
+  - Done as `pitchin-prod-monthly` ($5), with an extra alert at 100% of actual spend, because forecasts need some spending history first. The org-wide `org-total-monthly` ($10) in the management account alerts at 100% forecast and 100% actual.
 
 **12. S3 bucket and manual upload**
 
