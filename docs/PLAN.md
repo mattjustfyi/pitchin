@@ -126,13 +126,13 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
 
 ### Phase 2 — AWS, by hand (learn it)
 
-**10. Isolate Pitch In in its own AWS account**
+**10. ✅ Isolate Pitch In in its own AWS account**
 
-- In the existing account, enable **AWS Organizations**. The existing account becomes the management account.
-- Create a member account, `pitchin-prod`. Later add `pitchin-staging`, which gives you staging without any changes here.
-- Enable **IAM Identity Center** and create your user and a permission set (AdministratorAccess to start with). Assign it to `pitchin-prod`.
-- Check that MFA is on for your root user, and turn it on for the Identity Center user.
-- Locally, run `aws configure sso` to create a `pitchin-prod` profile, then `aws sso login --profile pitchin-prod`. Never use long-lived access keys.
+- ✅ In the existing account, enable **AWS Organizations**. The existing account becomes the management account.
+- ✅ Create a member account, `pitchin-prod`. Later add `pitchin-staging`, which gives you staging without any changes here.
+- ✅ Enable **IAM Identity Center** and create your user and a permission set (AdministratorAccess to start with). Assign it to `pitchin-prod`.
+- ✅ Check that MFA is on for your root user, and turn it on for the Identity Center user.
+- ✅ Locally, run `aws configure sso` to create a `pitchin-prod` profile, then `aws sso login --profile pitchin-prod`. Never use long-lived access keys.
 
 **11. Billing alert**
 
