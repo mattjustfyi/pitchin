@@ -43,3 +43,7 @@ Omit unneeded properties from events.json simply to keep the filesize down. If w
 ## 2026-12-08: CloudFront pay-as-you-go pricing
 
 chose pay-as-you-go instead of free tier to access more features for experimentation, such as logs. In the future, we may want to use free tier due to it having free access to WAF.
+
+## 2026-12-08: Review rules in AGENTS.md, symlinked from CLAUDE.md
+
+The Claude review bot apparently doesn't read review.md, so for now, just put any review comments in agents.md and symlink to from Claude.md (because apparently the review bot also only reads Claude.md). Apparently, the managed code review service can read review.md, but that's on business and enterprise accounts, I think.
