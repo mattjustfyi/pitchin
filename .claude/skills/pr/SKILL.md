@@ -32,6 +32,17 @@ Use this template for writing the PR body:
 <optional: potential ramifications of merge>
 ```
 
+## Public information
+
+The repo is public, like its GitHub issues, so anyone can read the PR body, screenshots and output. Don't include sensitive information, such as:
+
+- secrets, tokens, keys or passwords
+- account IDs, ARNs, internal hostnames or resource names that aren't already in the repo
+- personal details, such as names, email addresses or phone numbers
+- local file paths or machine details
+
+Redact or crop these out of screenshots and captured output before adding them as evidence.
+
 ## Sections
 
 Skip all preambles and keep prose brief. Use the user's domain language from `GLOSSARY.md`.
