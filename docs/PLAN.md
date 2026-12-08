@@ -167,10 +167,11 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
   - All 5 `.au` registry servers and the local resolver returned the Route 53 nameservers within minutes.
 - This zone is **kept permanently** and imported into Terraform later, so the nameservers only change once.
 
-**15. ACM certificate (must be in us-east-1)**
+**15. ✅ ACM certificate (must be in us-east-1)**
 
-- CloudFront only accepts certificates from **us-east-1**, whatever region the rest of the site is in. Switch the console to N. Virginia for this step.
-- Request a certificate for `pitchin.au` and `www.pitchin.au` with DNS validation. Use "Create records in Route 53" and wait until its status is _Issued_.
+- ✅ CloudFront only accepts certificates from **us-east-1**, whatever region the rest of the site is in. Switch the console to N. Virginia for this step.
+- ✅ Request a certificate for `pitchin.au` and `www.pitchin.au` with DNS validation. Use "Create records in Route 53" and wait until its status is _Issued_.
+  - Done as `3e621af1-8f30-4690-a6b7-e5f3085f209f` (RSA 2048, not exportable). It was issued about 3 minutes after the records were created, and is valid for about 200 days, with ACM auto-renewing it. The two validation CNAMEs in the zone must stay, so renewal keeps working.
 
 **16. Connect the domain**
 
