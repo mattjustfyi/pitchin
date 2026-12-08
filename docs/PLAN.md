@@ -7,7 +7,7 @@ Pitch In (pitchin.au) is a discovery tool for drop-in volunteering in South Aust
 - **Repo:** public GitHub monorepo using pnpm workspaces
 - **Frontend:** Vite + React + TypeScript. A static SPA that fetches `/events.json` at runtime. Filters live in the URL query string. There are no path routes.
 - **Data:** a source dataset of event series, with RRULEs and explicit dates. A TypeScript generator expands it into `events.json`. The generator uses the `rrule` package and is tested with Vitest. It's run manually for now, in roughly 3-month increments.
-- **Hosting:** a private S3 bucket behind CloudFront (OAC), with an ACM certificate in us-east-1. DNS is in Route 53. The domain is registered at Namecheap.
+- **Hosting:** a private S3 bucket behind CloudFront (OAC), with an ACM certificate in us-east-1. DNS is in Route 53. The domain is registered at VentraIP.
 - **AWS account:** a dedicated member account for Pitch In, inside an AWS Organization, with Identity Center sign-in. Staging can get its own account later.
 - **IaC:** Terraform. The site is built by hand first to learn it, then rebuilt from Terraform. The hosted zone is kept and imported. State lives in an S3 backend with native locking.
 - **CI/CD:** GitHub Actions. CI runs from day one. Deploys use OIDC: build, sync to S3, invalidate only what needs it.
@@ -157,11 +157,14 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
   - The hashed JS file showed `Miss`, then `Hit` with an `age` header. `index.html` and `events.json` show `RefreshHit` on repeat requests, because `no-cache` makes CloudFront check with S3 each time.
 - ✅ **Done when:** the site works at `https://dxxxx.cloudfront.net`, and direct S3 URLs return 403.
 
-**14. Route 53 hosted zone**
+**14. ✅ Route 53 hosted zone**
 
-- Create a public hosted zone for `pitchin.au` in `pitchin-prod`.
-- Change the nameservers at Namecheap to the 4 Route 53 NS records.
-- Check with `dig NS pitchin.au +short`. Propagation can take hours.
+- ✅ Create a public hosted zone for `pitchin.au` in `pitchin-prod`.
+  - Done as `Z0862313S17G9VM1FVGI`, with nameservers `ns-190.awsdns-23.com`, `ns-1020.awsdns-63.net`, `ns-1518.awsdns-61.org` and `ns-1665.awsdns-16.co.uk`.
+- ✅ Change the nameservers at VentraIP to the 4 Route 53 NS records.
+  - VentraIP had no DNS records for the domain, so there was nothing to copy over.
+- ✅ Check with `dig NS pitchin.au +short`. Propagation can take hours.
+  - All 5 `.au` registry servers and the local resolver returned the Route 53 nameservers within minutes.
 - This zone is **kept permanently** and imported into Terraform later, so the nameservers only change once.
 
 **15. ACM certificate (must be in us-east-1)**
