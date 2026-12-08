@@ -149,11 +149,13 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
   - The second pass uploads everything except `assets/*` (`--exclude "assets/*"`), so `favicon.svg` and any future unhashed files also get `no-cache`.
 - ✅ Inspect the uploaded objects to see the metadata on each.
 
-**13. CloudFront**
+**13. ✅ CloudFront**
 
-- Create a distribution with the bucket as origin, using **Origin Access Control**. Apply the bucket policy it generates, which lets only this distribution read the bucket. Set `index.html` as the default root object, and redirect HTTP to HTTPS.
-- **Learning step, cache policy:** use the managed `CachingOptimized` policy and check that it respects your `Cache-Control` headers. Look at the `x-cache` response header (Hit or Miss) in browser dev tools.
-- **Done when:** the site works at `https://dxxxx.cloudfront.net`, and direct S3 URLs return 403.
+- ✅ Create a distribution with the bucket as origin, using **Origin Access Control**. Apply the bucket policy it generates, which lets only this distribution read the bucket. Set `index.html` as the default root object, and redirect HTTP to HTTPS.
+  - Done as `pitchin-prod-site` (`E1FW6ODZDHHKDP`, `d9r1kqtt9g27b.cloudfront.net`) on pay-as-you-go pricing, with no WAF. The console's "Allow private S3 bucket access to CloudFront" option creates the OAC and applies the bucket policy in one step. The default root object had to be set after creation.
+- ✅ **Learning step, cache policy:** use the managed `CachingOptimized` policy and check that it respects your `Cache-Control` headers. Look at the `x-cache` response header (Hit or Miss) in browser dev tools.
+  - The hashed JS file showed `Miss`, then `Hit` with an `age` header. `index.html` and `events.json` show `RefreshHit` on repeat requests, because `no-cache` makes CloudFront check with S3 each time.
+- ✅ **Done when:** the site works at `https://dxxxx.cloudfront.net`, and direct S3 URLs return 403.
 
 **14. Route 53 hosted zone**
 

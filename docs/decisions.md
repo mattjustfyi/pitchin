@@ -39,3 +39,7 @@ Include generated multi-day events that were started before the first day of the
 ## 2026-12-01: Public fields only in events.json
 
 Omit unneeded properties from events.json simply to keep the filesize down. If we want to use them at some point we can derive a property more useful or just include them. There's no secrecy, but there's less confusion in less data
+
+## 2026-12-08: CloudFront pay-as-you-go pricing
+
+chose pay-as-you-go instead of free tier to access more features for experimentation, such as logs. In the future, we may want to use free tier due to it having free access to WAF.
