@@ -173,12 +173,15 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
 - ✅ Request a certificate for `pitchin.au` and `www.pitchin.au` with DNS validation. Use "Create records in Route 53" and wait until its status is _Issued_.
   - Done as `3e621af1-8f30-4690-a6b7-e5f3085f209f` (RSA 2048, not exportable). It was issued about 3 minutes after the records were created, and is valid for about 200 days, with ACM auto-renewing it. The two validation CNAMEs in the zone must stay, so renewal keeps working.
 
-**16. Connect the domain**
+**16. ✅ Connect the domain**
 
-- On the distribution, add the alternate domain names `pitchin.au` and `www.pitchin.au`, and attach the certificate.
-- In Route 53, create `A` and `AAAA` alias records for the apex and `www` pointing at the distribution.
-- Choose a canonical host (suggestion: the apex) and redirect `www` to it with a small CloudFront Function.
-- **Done when:** `https://pitchin.au` serves the plain list.
+- ✅ On the distribution, add the alternate domain names `pitchin.au` and `www.pitchin.au`, and attach the certificate.
+  - Done with SNI only (dedicated IPs for legacy clients cost about US$600/month) and the console's default security policy, `TLSv1.2_2025`.
+- ✅ In Route 53, create `A` and `AAAA` alias records for the apex and `www` pointing at the distribution.
+  - The apex can't be a plain CNAME, because it must also hold the NS and SOA records. Alias queries to CloudFront are free.
+- ✅ Choose a canonical host (suggestion: the apex) and redirect `www` to it with a small CloudFront Function.
+  - Done as the apex `pitchin.au`, with function `pitchin-www-redirect` (`cloudfront-js-2.0`, viewer request on the default behaviour). It sends a 301 and keeps the path and query string. CloudFront has no built-in host redirect, and an S3 redirect bucket would need a second distribution for HTTPS.
+- ✅ **Done when:** `https://pitchin.au` serves the plain list.
 
 **17. Invalidation (learning step)**
 
