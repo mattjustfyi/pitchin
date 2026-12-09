@@ -47,3 +47,7 @@ chose pay-as-you-go instead of free tier to access more features for experimenta
 ## 2026-12-08: Review rules in AGENTS.md, symlinked from CLAUDE.md
 
 The Claude review bot apparently doesn't read review.md, so for now, just put any review comments in agents.md and symlink to from Claude.md (because apparently the review bot also only reads Claude.md). Apparently, the managed code review service can read review.md, but that's on business and enterprise accounts, I think.
+
+## 2026-12-09: Apex as the canonical domain
+
+Go with the apex just for shorter URLs. There seems to be no strong benefit for going with www, since cookies and subdomains are not a concern for us right now nor in the near future.
