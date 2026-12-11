@@ -1,0 +1,2 @@
+# AWS CLI profile for this repo, loaded by direnv
+export AWS_PROFILE=your-profile-name
