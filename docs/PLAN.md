@@ -137,7 +137,7 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
 **11. ✅ Billing alert**
 
 - ✅ In `pitchin-prod`, create an AWS Budget (for example $5/month) with email alerts at 50%, 80% and 100% of forecast. Optionally add an org-wide budget in the management account.
-  - Done as `pitchin-prod-monthly` ($5), with an extra alert at 100% of actual spend, because forecasts need some spending history first. The org-wide `org-total-monthly` ($10) in the management account alerts at 100% forecast and 100% actual.
+  - Done as `pitchin-prod-monthly`, with an extra alert at 100% of actual spend, because forecasts need some spending history first. The org-wide `org-total-monthly` in the management account alerts at 100% forecast and 100% actual.
 
 **12. ✅ S3 bucket and manual upload**
 
@@ -152,7 +152,7 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
 **13. ✅ CloudFront**
 
 - ✅ Create a distribution with the bucket as origin, using **Origin Access Control**. Apply the bucket policy it generates, which lets only this distribution read the bucket. Set `index.html` as the default root object, and redirect HTTP to HTTPS.
-  - Done as `pitchin-prod-site` (`E1FW6ODZDHHKDP`, `d9r1kqtt9g27b.cloudfront.net`) on pay-as-you-go pricing, with no WAF. The console's "Allow private S3 bucket access to CloudFront" option creates the OAC and applies the bucket policy in one step. The default root object had to be set after creation.
+  - Done as `pitchin-prod-site` on pay-as-you-go pricing, with no WAF. The console's "Allow private S3 bucket access to CloudFront" option creates the OAC and applies the bucket policy in one step. The default root object had to be set after creation.
 - ✅ **Learning step, cache policy:** use the managed `CachingOptimized` policy and check that it respects your `Cache-Control` headers. Look at the `x-cache` response header (Hit or Miss) in browser dev tools.
   - The hashed JS file showed `Miss`, then `Hit` with an `age` header. `index.html` and `events.json` show `RefreshHit` on repeat requests, because `no-cache` makes CloudFront check with S3 each time.
 - ✅ **Done when:** the site works at `https://dxxxx.cloudfront.net`, and direct S3 URLs return 403.
@@ -160,7 +160,7 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
 **14. ✅ Route 53 hosted zone**
 
 - ✅ Create a public hosted zone for `pitchin.au` in `pitchin-prod`.
-  - Done as `Z0862313S17G9VM1FVGI`, with nameservers `ns-190.awsdns-23.com`, `ns-1020.awsdns-63.net`, `ns-1518.awsdns-61.org` and `ns-1665.awsdns-16.co.uk`.
+  - Done with nameservers `ns-190.awsdns-23.com`, `ns-1020.awsdns-63.net`, `ns-1518.awsdns-61.org` and `ns-1665.awsdns-16.co.uk`.
 - ✅ Change the nameservers at VentraIP to the 4 Route 53 NS records.
   - VentraIP had no DNS records for the domain, so there was nothing to copy over.
 - ✅ Check with `dig NS pitchin.au +short`. Propagation can take hours.
@@ -171,7 +171,7 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
 
 - ✅ CloudFront only accepts certificates from **us-east-1**, whatever region the rest of the site is in. Switch the console to N. Virginia for this step.
 - ✅ Request a certificate for `pitchin.au` and `www.pitchin.au` with DNS validation. Use "Create records in Route 53" and wait until its status is _Issued_.
-  - Done as `3e621af1-8f30-4690-a6b7-e5f3085f209f` (RSA 2048, not exportable). It was issued about 3 minutes after the records were created, and is valid for about 200 days, with ACM auto-renewing it. The two validation CNAMEs in the zone must stay, so renewal keeps working.
+  - Done as an RSA 2048 certificate that isn't exportable. It was issued about 3 minutes after the records were created, and is valid for about 200 days, with ACM auto-renewing it. The two validation CNAMEs in the zone must stay, so renewal keeps working.
 
 **16. ✅ Connect the domain**
 
