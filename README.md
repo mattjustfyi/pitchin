@@ -44,6 +44,8 @@ pnpm install
 pnpm --filter web dev
 ```
 
+To run AWS CLI commands, install [direnv](https://direnv.net), copy `.envrc.example` to `.envrc`, set your AWS profile name in it, and run `direnv allow`.
+
 ### Scripts
 
 Run from the repo root:

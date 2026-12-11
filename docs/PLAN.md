@@ -183,9 +183,12 @@ These move from "Future" into v1. Each new field gets added to the schema, then 
   - Done as the apex `pitchin.au`, with function `pitchin-www-redirect` (`cloudfront-js-2.0`, viewer request on the default behaviour). It sends a 301 and keeps the path and query string. CloudFront has no built-in host redirect, and an S3 redirect bucket would need a second distribution for HTTPS.
 - ✅ **Done when:** `https://pitchin.au` serves the plain list.
 
-**17. Invalidation (learning step)**
+**17. ✅ Invalidation (learning step)**
 
-- Change `events.json`, upload it, and see what CloudFront serves. Then run an invalidation for `/events.json` only, and compare. Because of the cache headers from step 12, you should rarely need this.
+- ✅ Change `events.json`, upload it, and see what CloudFront serves. Then run an invalidation for `/events.json` only, and compare. Because of the cache headers from step 12, you should rarely need this.
+  - Done with a test edit to one event name. The new ETag showed up on the first request after the upload (`Miss`), with no invalidation, because `no-cache` makes CloudFront check with S3 each time.
+  - The `/events.json` invalidation completed in a few seconds and was free (the first 1,000 paths a month are free, then about US$0.005 per path, and a wildcard counts as one). Afterwards the file showed `Miss`, then `RefreshHit`, with the same ETag, so nothing changed for viewers. Invalidation matters for long-cached files, not `no-cache` ones.
+  - The original was restored by re-uploading a saved copy with the same `Cache-Control` and `Content-Type`.
 
 ### Phase 3 — Terraform
 
